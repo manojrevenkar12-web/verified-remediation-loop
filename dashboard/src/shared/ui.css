@@ -1,0 +1,18 @@
+.section { max-width: var(--max); margin: 0 auto; padding: var(--s7) var(--s5) 0; }
+.section h2 { font-size: var(--t-xl); font-weight: 800; letter-spacing: -0.01em; line-height: var(--lh-tight); margin: 0 0 var(--s3); }
+.lede { color: var(--muted); max-width: var(--measure); margin: 0 0 var(--s5); }
+.state { background: var(--paper); border: 1px solid var(--line); border-radius: var(--r3); padding: var(--s6); max-width: var(--max); margin: var(--s7) auto; }
+.state-error { border-color: var(--fail); }
+.state-title { font-weight: 700; margin: 0 0 var(--s2); }
+.state-body { color: var(--muted); margin: 0 0 var(--s4); }
+.button { font: inherit; font-weight: 600; color: var(--paper); background: var(--ink); border: 0; border-radius: var(--r2); padding: var(--s2) var(--s4); cursor: pointer; }
+.segmented { display: inline-flex; flex-wrap: wrap; gap: var(--s1); padding: var(--s1); background: var(--line-soft); border-radius: var(--r2); margin-bottom: var(--s5); }
+.segmented button { font: inherit; font-size: var(--t-sm); border: 0; background: transparent; color: var(--muted); padding: var(--s1) var(--s3); border-radius: var(--r1); cursor: pointer; }
+.segmented button.on { background: var(--paper); color: var(--ink); font-weight: 600; box-shadow: 0 0 0 1px var(--line); }
+.skeleton { max-width: var(--max); margin: var(--s7) auto; padding: 0 var(--s5); }
+.skeleton > div { background: var(--line-soft); border-radius: var(--r1); margin-bottom: var(--s3); animation: pulse 1.4s ease-in-out infinite; }
+.skeleton-head { height: var(--t-2xl); width: 70%; }
+.skeleton-strip { height: var(--col-h); }
+.skeleton-strip.short { height: calc(var(--col-h) / 2); }
+.skeleton-row { height: var(--bar-h); }
+@keyframes pulse { 50% { opacity: 0.5; } }

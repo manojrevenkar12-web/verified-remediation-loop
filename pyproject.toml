@@ -1,0 +1,31 @@
+[project]
+name = "verified-remediation-loop"
+version = "1.0.0"
+description = "Remediation agents that act only when the telemetry says it is safe, verify every action against it, and earn autonomy per action and service"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "pyyaml>=6"]
+
+[project.optional-dependencies]
+service = ["fastapi>=0.110", "uvicorn>=0.29", "prometheus-client>=0.20"]
+dev = ["pytest>=8", "ruff>=0.4", "fastapi>=0.110", "httpx>=0.27", "prometheus-client>=0.20", "uvicorn>=0.29"]
+
+[project.scripts]
+vrl = "vrl.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 170
+src = ["src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905", "E501", "E731", "B023", "E741", "B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

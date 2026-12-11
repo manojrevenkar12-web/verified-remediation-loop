@@ -1,0 +1,6 @@
+.claims { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s2); }
+.claims li { display: grid; grid-template-columns: 4.5em 1fr; gap: var(--s3); font-size: var(--t-sm); padding: var(--s3) var(--s4); background: var(--paper); border: 1px solid var(--line-soft); border-radius: var(--r2); max-width: 92ch; }
+.claim-mark { font-weight: 700; }
+.holds .claim-mark { color: var(--verified); }
+.fails .claim-mark { color: var(--harm); }
+.claim-id { display: block; color: var(--muted); font-size: var(--t-xs); }

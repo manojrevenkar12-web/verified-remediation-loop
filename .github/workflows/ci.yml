@@ -1,0 +1,76 @@
+name: ci
+on: [push, pull_request]
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -c constraints.txt -e ".[dev]"
+      - run: ruff check src tests
+      - name: Tests (stack, grounding, dry run, verification, autonomy, loop, service, MCP, study discipline)
+        run: pytest -q
+      - name: The platform never imports the truth
+        run: |
+          ! grep -rnE "^\s*(from|import) vrl\.(world\.(incidents|effects)|sim)\b" src/vrl/platform
+      - name: Pre-registered claims hold on the committed results
+        run: vrl claims
+      - name: README, charts and dashboard data are generated, not edited
+        run: |
+          vrl readme && vrl export
+          git diff --exit-code README.md docs/charts/ dashboard/public/data/
+      - name: Rerunning the dev weeks here gives the same numbers and verdicts
+        run: |
+          cp results/dev.json /tmp/dev.json
+          vrl dev
+          vrl reproduce /tmp/dev.json
+
+  grafana-stack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: The loop, Prometheus and Grafana come up; replayed incidents reach the provisioned dashboard
+        run: |
+          docker compose up -d --build
+          for i in $(seq 1 60); do curl -sf localhost:8080/readyz && curl -sf localhost:3000/api/health && break; sleep 3; done
+          test "$(docker compose exec -T api id -u)" = "10001"
+          N=12 scripts/replay.sh
+          curl -sf localhost:3000/api/dashboards/uid/vrl-loop | jq -e '.dashboard.panels | length == 8'
+          for i in $(seq 1 30); do
+            v=$(curl -sf 'localhost:9090/api/v1/query?query=sum(vrl_incidents_total)' | jq -r '.data.result[0].value[1] // "0"')
+            [ "$v" != "0" ] && break; sleep 3
+          done
+          test "$v" != "0"
+          curl -sf -G localhost:3000/api/datasources/proxy/uid/vrl-prom/api/v1/query --data-urlencode 'query=sum(vrl_incidents_total)' | jq -e '.data.result | length == 1'
+      - if: failure()
+        run: docker compose logs --tail 80
+
+  mcp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -c constraints.txt -e .
+      - name: The MCP server answers initialize, tools/list and a tool call over stdio
+        run: |
+          printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{}}' '{"jsonrpc":"2.0","method":"notifications/initialized"}' \
+            '{"jsonrpc":"2.0","id":2,"method":"tools/list"}' \
+            '{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"propose_remediation","arguments":{"week":2,"index":4}}}' \
+            | python -m vrl.serve.mcp > /tmp/out.jsonl
+          test "$(wc -l < /tmp/out.jsonl)" = 3
+          tail -1 /tmp/out.jsonl | jq -e '.result.isError == false and (.result.structuredContent.hypotheses | length) >= 1'
+
+  dashboard:
+    runs-on: ubuntu-latest
+    defaults:
+      run: { working-directory: dashboard }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22", cache: npm, cache-dependency-path: dashboard/package-lock.json }
+      - run: npm ci
+      - run: npm test
+      - run: npm run build

@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: verified-remediation-loop
+    folder: Remediation
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards

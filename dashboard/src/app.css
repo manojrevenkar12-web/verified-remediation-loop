@@ -1,0 +1,2 @@
+main { padding-bottom: var(--s8); }
+.foot { max-width: var(--max); margin: var(--s8) auto 0; padding: var(--s4) var(--s5) 0; border-top: 1px solid var(--line); color: var(--muted); font-size: var(--t-sm); }

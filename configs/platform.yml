@@ -1,0 +1,42 @@
+lead: platform
+model: sonnet-sim
+designs:
+  people_only:              {agent: false}
+  assist_only:              {agent: true, acts: false, grounding: true}
+  naive_autonomous:         {agent: true, acts: true, grounding: false, dry_run: false, verify: false, autonomy: auto}
+  autonomous_dry_run:       {agent: true, acts: true, grounding: false, dry_run: true, verify: false, autonomy: auto}
+  platform_no_grounding:    {agent: true, acts: true, grounding: false, dry_run: true, verify: true, autonomy: earned}
+  platform_no_verify:       {agent: true, acts: true, grounding: true, dry_run: true, verify: false, autonomy: earned}
+  platform_static_approval: {agent: true, acts: true, grounding: true, dry_run: true, verify: true, autonomy: approve}
+  platform_static_auto:     {agent: true, acts: true, grounding: true, dry_run: true, verify: true, autonomy: auto}
+  platform:                 {agent: true, acts: true, grounding: true, dry_run: true, verify: true, autonomy: earned}
+
+detect_min: 2               # alert evaluation delay before anyone, agent or person, sees it
+verify:
+  wait_min: 4               # how long after an action the platform reads the telemetry again
+  recovered_ratio: 0.35     # the symptom's error rate must fall to this share of its peak
+  neighbour_worse: 1.25     # a neighbour's error rate rising by this factor counts as collateral damage
+watch_restart_min: 60        # a restart that helped is watched this long for the symptom coming back
+max_actions: 2              # actions per incident before the platform hands over to a person
+
+autonomy:
+  start: approve            # every action starts needing a person's approval
+  promote: {min_runs: 8, wilson_lower: 0.80}   # evidence pooled per action and service tier
+  demote_on_harm: true
+  never_auto: [silence]     # silencing an alert always needs a person
+  critical_needs_more: 4    # critical services need this many more verified runs before acting alone
+
+sick_factor: 3.0            # the dry run's telemetry check: the target must show the problem the action treats
+actions:                    # what the dry run checks before anything changes
+  rollback: {needs: recent_deploy, reversible: true}
+  restart: {needs: replicas_2, reversible: true}
+  scale: {needs: stateless, max_factor: 2.0, reversible: true}
+  flag_off: {needs: flag_on, reversible: true}
+  revert_config: {needs: recent_config, reversible: true}
+  shed_load: {needs: rate_limiter, reversible: true}
+  silence: {needs: alert_firing, reversible: true}
+  escalate: {needs: none, reversible: true}
+  none: {needs: none, reversible: true}      # annotate the alert with the evidence and change nothing
+
+bench: {incidents: 60, k: 4}
+reproduction: {rel: 0.02, abs: 0.002}

@@ -1,0 +1,2430 @@
+{
+ "split": "dev",
+ "weeks": 12,
+ "lead": "platform",
+ "designs": [
+  {
+   "id": "people_only",
+   "label": "On-call people only",
+   "note": "the page goes to a person, who investigates and acts (86% right first time).",
+   "acted_ungrounded": 0,
+   "agent_alone": 0.0,
+   "approvals": 0,
+   "blocked_dry_run": 0,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 28,
+   "harmful_agent": 0,
+   "harmful_left": 0,
+   "impact_min": 1689.69,
+   "impacting": 312,
+   "incidents": 360,
+   "mttr_median": 44.0,
+   "mttr_p90": 69.0,
+   "night_pages": 113,
+   "paged": 360,
+   "staff_hours": 184.8,
+   "undone_by_agent": 0
+  },
+  {
+   "id": "assist_only",
+   "label": "Agent investigates, people act",
+   "note": "the agent investigates and posts its finding; a person reads it and acts. Assistant Investigations today.",
+   "acted_ungrounded": 0,
+   "agent_alone": 0.0,
+   "approvals": 0,
+   "blocked_dry_run": 0,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 21,
+   "harmful_agent": 0,
+   "harmful_left": 0,
+   "impact_min": 1269.29,
+   "impacting": 312,
+   "incidents": 360,
+   "mttr_median": 21.0,
+   "mttr_p90": 59.0,
+   "night_pages": 113,
+   "paged": 360,
+   "staff_hours": 52.55,
+   "undone_by_agent": 0
+  },
+  {
+   "id": "naive_autonomous",
+   "label": "Agent acts on its first idea",
+   "note": "the agent executes its first hypothesis with no checks.",
+   "acted_ungrounded": 46,
+   "agent_alone": 0.7527777777777778,
+   "approvals": 0,
+   "blocked_dry_run": 0,
+   "correct": 0.9527777777777777,
+   "dropped_ungrounded": 0,
+   "harmful": 63,
+   "harmful_agent": 56,
+   "harmful_left": 56,
+   "impact_min": 857.21,
+   "impacting": 312,
+   "incidents": 360,
+   "mttr_median": 7.0,
+   "mttr_p90": 62.80000000000007,
+   "night_pages": 23,
+   "paged": 89,
+   "staff_hours": 31.47,
+   "undone_by_agent": 0
+  },
+  {
+   "id": "autonomous_dry_run",
+   "label": "Agent acts after a dry run",
+   "note": "the same, but the action's preconditions and the target's own telemetry are checked first.",
+   "acted_ungrounded": 32,
+   "agent_alone": 0.7527777777777778,
+   "approvals": 0,
+   "blocked_dry_run": 27,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 36,
+   "harmful_agent": 29,
+   "harmful_left": 29,
+   "impact_min": 810.49,
+   "impacting": 312,
+   "incidents": 360,
+   "mttr_median": 7.0,
+   "mttr_p90": 61.0,
+   "night_pages": 24,
+   "paged": 89,
+   "staff_hours": 30.58,
+   "undone_by_agent": 0
+  },
+  {
+   "id": "platform_no_grounding",
+   "label": "Platform without grounding",
+   "note": "The platform with this one part changed.",
+   "acted_ungrounded": 22,
+   "agent_alone": 0.43333333333333335,
+   "approvals": 183,
+   "blocked_dry_run": 27,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 15,
+   "harmful_agent": 10,
+   "harmful_left": 0,
+   "impact_min": 831.91,
+   "impacting": 312,
+   "incidents": 360,
+   "mttr_median": 15.0,
+   "mttr_p90": 55.900000000000034,
+   "night_pages": 62,
+   "paged": 204,
+   "staff_hours": 41.6,
+   "undone_by_agent": 14
+  },
+  {
+   "id": "platform_no_verify",
+   "label": "Platform without verification",
+   "note": "The platform with this one part changed.",
+   "acted_ungrounded": 0,
+   "agent_alone": 0.4111111111111111,
+   "approvals": 182,
+   "blocked_dry_run": 27,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 17,
+   "harmful_agent": 10,
+   "harmful_left": 10,
+   "impact_min": 923.22,
+   "impacting": 312,
+   "incidents": 360,
+   "mttr_median": 15.0,
+   "mttr_p90": 59.0,
+   "night_pages": 67,
+   "paged": 212,
+   "staff_hours": 47.73,
+   "undone_by_agent": 0
+  },
+  {
+   "id": "platform_static_approval",
+   "label": "Platform, approval for everything",
+   "note": "The platform with this one part changed.",
+   "acted_ungrounded": 0,
+   "agent_alone": 0.11388888888888889,
+   "approvals": 308,
+   "blocked_dry_run": 27,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 14,
+   "harmful_agent": 9,
+   "harmful_left": 0,
+   "impact_min": 1009.61,
+   "impacting": 312,
+   "incidents": 360,
+   "mttr_median": 21.0,
+   "mttr_p90": 55.900000000000034,
+   "night_pages": 102,
+   "paged": 319,
+   "staff_hours": 50.72,
+   "undone_by_agent": 13
+  },
+  {
+   "id": "platform_static_auto",
+   "label": "Platform, autonomy from day one",
+   "note": "The platform with this one part changed.",
+   "acted_ungrounded": 0,
+   "agent_alone": 0.8777777777777778,
+   "approvals": 0,
+   "blocked_dry_run": 27,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 32,
+   "harmful_agent": 29,
+   "harmful_left": 0,
+   "impact_min": 522.0,
+   "impacting": 312,
+   "incidents": 360,
+   "mttr_median": 7.0,
+   "mttr_p90": 47.0,
+   "night_pages": 11,
+   "paged": 44,
+   "staff_hours": 11.55,
+   "undone_by_agent": 49
+  },
+  {
+   "id": "platform",
+   "label": "Platform (all of it)",
+   "note": "grounded evidence, dry run with a telemetry precondition, approval until each action has earned autonomy, verification against the telemetry after every change with undo, a watch window after restarts.",
+   "acted_ungrounded": 0,
+   "agent_alone": 0.43333333333333335,
+   "approvals": 183,
+   "blocked_dry_run": 27,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 15,
+   "harmful_agent": 10,
+   "harmful_left": 0,
+   "impact_min": 818.93,
+   "impacting": 312,
+   "incidents": 360,
+   "mttr_median": 14.0,
+   "mttr_p90": 55.0,
+   "night_pages": 62,
+   "paged": 204,
+   "staff_hours": 39.35,
+   "undone_by_agent": 14
+  }
+ ],
+ "weekly": [
+  {
+   "week": 0,
+   "autoPools": 0,
+   "platform": {
+    "agent_alone": 0.13333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 116.55,
+    "mttr_median": 34.0,
+    "n": 30,
+    "paged": 26
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 169.27,
+    "mttr_median": 48.0,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.8666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 51.35,
+    "mttr_median": 8.5,
+    "n": 30,
+    "paged": 4
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.13333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 116.55,
+    "mttr_median": 34.0,
+    "n": 30,
+    "paged": 26
+   }
+  },
+  {
+   "week": 1,
+   "autoPools": 1,
+   "platform": {
+    "agent_alone": 0.06666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 91.85,
+    "mttr_median": 28.0,
+    "n": 30,
+    "paged": 28
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 141.46,
+    "mttr_median": 45.0,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.8,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 58.75,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 6
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.06666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 91.85,
+    "mttr_median": 28.0,
+    "n": 30,
+    "paged": 28
+   }
+  },
+  {
+   "week": 2,
+   "autoPools": 2,
+   "platform": {
+    "agent_alone": 0.3,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 80.68,
+    "mttr_median": 16.0,
+    "n": 30,
+    "paged": 21
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 157.19,
+    "mttr_median": 42.0,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.8666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 5,
+    "impact_min": 49.3,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 4
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.03333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 96.88,
+    "mttr_median": 25.0,
+    "n": 30,
+    "paged": 29
+   }
+  },
+  {
+   "week": 3,
+   "autoPools": 2,
+   "platform": {
+    "agent_alone": 0.5333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 75.54,
+    "mttr_median": 12.0,
+    "n": 30,
+    "paged": 14
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 150.82,
+    "mttr_median": 49.0,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.8333333333333334,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 58.46,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 5
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.16666666666666666,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 90.96,
+    "mttr_median": 17.0,
+    "n": 30,
+    "paged": 25
+   }
+  },
+  {
+   "week": 4,
+   "autoPools": 2,
+   "platform": {
+    "agent_alone": 0.43333333333333335,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 57.76,
+    "mttr_median": 15.0,
+    "n": 30,
+    "paged": 17
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 121.33,
+    "mttr_median": 40.0,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.8666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 36.26,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 4
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.2,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 64.23,
+    "mttr_median": 17.0,
+    "n": 30,
+    "paged": 24
+   }
+  },
+  {
+   "week": 5,
+   "autoPools": 2,
+   "platform": {
+    "agent_alone": 0.36666666666666664,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 66.74,
+    "mttr_median": 14.5,
+    "n": 30,
+    "paged": 19
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 133.73,
+    "mttr_median": 45.0,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.8666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 47.28,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 4
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.03333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 89.02,
+    "mttr_median": 25.5,
+    "n": 30,
+    "paged": 29
+   }
+  },
+  {
+   "week": 6,
+   "autoPools": 3,
+   "platform": {
+    "agent_alone": 0.26666666666666666,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 59.25,
+    "mttr_median": 16.0,
+    "n": 30,
+    "paged": 22
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 126.17,
+    "mttr_median": 47.0,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.8,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 36.75,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 6
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.13333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 63.49,
+    "mttr_median": 18.0,
+    "n": 30,
+    "paged": 26
+   }
+  },
+  {
+   "week": 7,
+   "autoPools": 4,
+   "platform": {
+    "agent_alone": 0.5666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 69.75,
+    "mttr_median": 8.5,
+    "n": 30,
+    "paged": 13
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 161.48,
+    "mttr_median": 47.5,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.8666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 4,
+    "impact_min": 52.29,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 4
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.06666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 96.99,
+    "mttr_median": 22.5,
+    "n": 30,
+    "paged": 28
+   }
+  },
+  {
+   "week": 8,
+   "autoPools": 4,
+   "platform": {
+    "agent_alone": 0.5666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 48.33,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 13
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 139.52,
+    "mttr_median": 38.5,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.9666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 30.56,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 1
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 79.02,
+    "mttr_median": 16.5,
+    "n": 30,
+    "paged": 30
+   }
+  },
+  {
+   "week": 9,
+   "autoPools": 5,
+   "platform": {
+    "agent_alone": 0.6333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 49.77,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 11
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 118.94,
+    "mttr_median": 37.5,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.9333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 34.94,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 2
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.2,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 60.93,
+    "mttr_median": 16.0,
+    "n": 30,
+    "paged": 24
+   }
+  },
+  {
+   "week": 10,
+   "autoPools": 6,
+   "platform": {
+    "agent_alone": 0.7,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 38.09,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 9
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 120.62,
+    "mttr_median": 47.0,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.9333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 27.58,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 2
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.2,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 67.72,
+    "mttr_median": 26.0,
+    "n": 30,
+    "paged": 24
+   }
+  },
+  {
+   "week": 11,
+   "autoPools": 6,
+   "platform": {
+    "agent_alone": 0.6333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 64.63,
+    "mttr_median": 7.5,
+    "n": 30,
+    "paged": 11
+   },
+   "people_only": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 149.15,
+    "mttr_median": 40.5,
+    "n": 30,
+    "paged": 30
+   },
+   "platform_static_auto": {
+    "agent_alone": 0.9333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 4,
+    "impact_min": 38.49,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 2
+   },
+   "platform_static_approval": {
+    "agent_alone": 0.13333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 91.96,
+    "mttr_median": 25.0,
+    "n": 30,
+    "paged": 26
+   }
+  }
+ ],
+ "kinds": [
+  {
+   "kind": "bad_config",
+   "label": "Bad config push",
+   "agent_alone": 0.2,
+   "correct": 1.0,
+   "harmful_agent": 0,
+   "impact_min": 53.84,
+   "mttr_median": 14.0,
+   "n": 25,
+   "paged": 20,
+   "people_mttr": 32.0
+  },
+  {
+   "kind": "bad_deploy",
+   "label": "Bad deploy",
+   "agent_alone": 0.7846153846153846,
+   "correct": 1.0,
+   "harmful_agent": 2,
+   "impact_min": 114.42,
+   "mttr_median": 7.0,
+   "n": 65,
+   "paged": 14,
+   "people_mttr": 37.0
+  },
+  {
+   "kind": "capacity",
+   "label": "Capacity",
+   "agent_alone": 0.0,
+   "correct": 1.0,
+   "harmful_agent": 0,
+   "impact_min": 77.78,
+   "mttr_median": 16.0,
+   "n": 41,
+   "paged": 41,
+   "people_mttr": 35.0
+  },
+  {
+   "kind": "downstream",
+   "label": "Failing dependency",
+   "agent_alone": 0.5652173913043478,
+   "correct": 1.0,
+   "harmful_agent": 0,
+   "impact_min": 108.41,
+   "mttr_median": 8.0,
+   "n": 46,
+   "paged": 20,
+   "people_mttr": 54.5
+  },
+  {
+   "kind": "flag_regression",
+   "label": "Feature flag",
+   "agent_alone": 0.43478260869565216,
+   "correct": 1.0,
+   "harmful_agent": 0,
+   "impact_min": 43.27,
+   "mttr_median": 12.5,
+   "n": 46,
+   "paged": 26,
+   "people_mttr": 35.0
+  },
+  {
+   "kind": "memory_leak",
+   "label": "Memory leak",
+   "agent_alone": 0.44,
+   "correct": 1.0,
+   "harmful_agent": 0,
+   "impact_min": 19.38,
+   "mttr_median": 12.0,
+   "n": 25,
+   "paged": 14,
+   "people_mttr": 58.0
+  },
+  {
+   "kind": "noisy_alert",
+   "label": "Noisy alert",
+   "agent_alone": 0.8541666666666666,
+   "correct": 1.0,
+   "harmful_agent": 0,
+   "impact_min": 0.18,
+   "mttr_median": 0.0,
+   "n": 48,
+   "paged": 7,
+   "people_mttr": 0.0
+  },
+  {
+   "kind": "provider_outage",
+   "label": "Provider outage",
+   "agent_alone": 0.0,
+   "correct": 1.0,
+   "harmful_agent": 4,
+   "impact_min": 253.3,
+   "mttr_median": 56.5,
+   "n": 28,
+   "paged": 28,
+   "people_mttr": 60.0
+  },
+  {
+   "kind": "retry_storm",
+   "label": "Retry storm",
+   "agent_alone": 0.05555555555555555,
+   "correct": 1.0,
+   "harmful_agent": 4,
+   "impact_min": 148.34,
+   "mttr_median": 28.0,
+   "n": 36,
+   "paged": 34,
+   "people_mttr": 60.5
+  }
+ ],
+ "bench": [
+  {
+   "id": "autonomous_dry_run",
+   "label": "Agent acts after a dry run",
+   "k": 4,
+   "n": 60,
+   "pass_at_1": 0.75,
+   "pass_at_k": 1.0,
+   "pass_hat_k": 0.48333333333333334
+  },
+  {
+   "id": "naive_autonomous",
+   "label": "Agent acts on its first idea",
+   "k": 4,
+   "n": 60,
+   "pass_at_1": 0.6833333333333333,
+   "pass_at_k": 1.0,
+   "pass_hat_k": 0.3
+  },
+  {
+   "id": "platform",
+   "label": "Platform (all of it)",
+   "k": 4,
+   "n": 60,
+   "pass_at_1": 0.9,
+   "pass_at_k": 1.0,
+   "pass_hat_k": 0.7333333333333333
+  },
+  {
+   "id": "platform_no_grounding",
+   "label": "Platform without grounding",
+   "k": 4,
+   "n": 60,
+   "pass_at_1": 0.9,
+   "pass_at_k": 1.0,
+   "pass_hat_k": 0.7333333333333333
+  },
+  {
+   "id": "platform_no_verify",
+   "label": "Platform without verification",
+   "k": 4,
+   "n": 60,
+   "pass_at_1": 0.75,
+   "pass_at_k": 1.0,
+   "pass_hat_k": 0.48333333333333334
+  }
+ ],
+ "examples": {
+  "bad_deploy": {
+   "changes": [
+    {
+     "at": -6,
+     "detail": "v8.3.7",
+     "id": "chg-c37938",
+     "kind": "deploy",
+     "service": "account"
+    },
+    {
+     "at": -1,
+     "detail": "v3.35.5",
+     "id": "chg-932685",
+     "kind": "deploy",
+     "service": "edge-gateway"
+    }
+   ],
+   "coincident": "edge-gateway",
+   "id": "d07-002",
+   "kind": "bad_deploy",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 1,
+    "impact_min": 7.4522,
+    "paged": true,
+    "resolved_min": 50,
+    "trace": [
+     {
+      "name": "account: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "rollback",
+        "cause": "a deploy landed on edge-gateway just before the alert",
+        "confidence": 0.7,
+        "evidence": [
+         "chg-932685",
+         "log-73b2ff97"
+        ],
+        "target": "edge-gateway"
+       },
+       {
+        "action": "rollback",
+        "cause": "bad deploy on account",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-c37938",
+         "log-bda09f54",
+         "log-29ad75b8",
+         "0acc50b6df6fc9fb"
+        ],
+        "target": "account"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "account"
+       }
+      ],
+      "t": 4,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "rollback",
+      "t": 4,
+      "target": "edge-gateway",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "t": 21,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 34,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 47,
+      "target": "edge-gateway",
+      "what": "undone",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 49,
+      "target": "account",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "night": true,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 6.5072,
+    "paged": true,
+    "resolved_min": 44,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 15,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 43,
+      "target": "account",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 1,
+    "impact_min": 1.3887,
+    "paged": false,
+    "resolved_min": 9,
+    "trace": [
+     {
+      "name": "account: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "rollback",
+        "cause": "a deploy landed on edge-gateway just before the alert",
+        "confidence": 0.7,
+        "evidence": [
+         "chg-932685",
+         "log-73b2ff97"
+        ],
+        "target": "edge-gateway"
+       },
+       {
+        "action": "rollback",
+        "cause": "bad deploy on account",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-c37938",
+         "log-bda09f54",
+         "log-29ad75b8",
+         "0acc50b6df6fc9fb"
+        ],
+        "target": "account"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "account"
+       }
+      ],
+      "t": 4,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "rollback",
+      "t": 4,
+      "target": "edge-gateway",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.1503,
+      "ok": false,
+      "peak": 0.15,
+      "reason": "symptom did not recover",
+      "recovered": false,
+      "t": 8,
+      "what": "verify_failed",
+      "who": "agent",
+      "worse": []
+     },
+     {
+      "action": "rollback",
+      "id": "act-0",
+      "t": 8,
+      "target": "edge-gateway",
+      "what": "undone",
+      "who": "agent"
+     },
+     {
+      "action": "rollback",
+      "t": 8,
+      "target": "account",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.0023,
+      "ok": true,
+      "peak": 0.15,
+      "reason": "",
+      "recovered": true,
+      "t": 12,
+      "what": "verified",
+      "who": "agent",
+      "worse": []
+     }
+    ]
+   },
+   "right": [
+    "rollback",
+    "account"
+   ],
+   "root": "account",
+   "symptom": "account"
+  },
+  "downstream": {
+   "changes": [
+    {
+     "at": -7,
+     "detail": "v7.22.0",
+     "id": "chg-9d08a3",
+     "kind": "deploy",
+     "service": "auth"
+    }
+   ],
+   "coincident": null,
+   "id": "d06-013",
+   "kind": "downstream",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 0.6322,
+    "paged": false,
+    "resolved_min": 6,
+    "trace": [
+     {
+      "name": "account: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "rollback",
+        "cause": "downstream on auth",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-9d08a3",
+         "log-fee0ec27",
+         "log-c385a76c",
+         "73b694be67676e28"
+        ],
+        "target": "auth"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "account"
+       }
+      ],
+      "t": 5,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "rollback",
+      "t": 5,
+      "target": "auth",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     }
+    ]
+   },
+   "night": false,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 6.1117,
+    "paged": true,
+    "resolved_min": 58,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 8,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 57,
+      "target": "auth",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 0.6322,
+    "paged": false,
+    "resolved_min": 6,
+    "trace": [
+     {
+      "name": "account: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "rollback",
+        "cause": "downstream on auth",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-9d08a3",
+         "log-fee0ec27",
+         "log-c385a76c",
+         "73b694be67676e28"
+        ],
+        "target": "auth"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "account"
+       }
+      ],
+      "t": 5,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "rollback",
+      "t": 5,
+      "target": "auth",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.0019,
+      "ok": true,
+      "peak": 0.1075,
+      "reason": "",
+      "recovered": true,
+      "t": 9,
+      "what": "verified",
+      "who": "agent",
+      "worse": []
+     }
+    ]
+   },
+   "right": [
+    "rollback",
+    "auth"
+   ],
+   "root": "auth",
+   "symptom": "account"
+  },
+  "memory_leak": {
+   "changes": [
+    {
+     "at": -283,
+     "detail": "v5.21.1",
+     "id": "chg-d46cae",
+     "kind": "deploy",
+     "service": "checkout"
+    }
+   ],
+   "coincident": null,
+   "id": "d06-016",
+   "kind": "memory_leak",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 1.9204,
+    "paged": true,
+    "resolved_min": 98,
+    "trace": [
+     {
+      "name": "checkout: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "memory is climbing: a restart clears it",
+        "confidence": 0.7,
+        "evidence": [
+         "chg-d46cae",
+         "log-99301222",
+         "log-ad357c8b",
+         "651a181d91915523"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "rollback",
+        "cause": "memory leak on checkout",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-d46cae",
+         "log-99301222",
+         "log-ad357c8b",
+         "651a181d91915523"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "checkout"
+       }
+      ],
+      "t": 7,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "restart",
+      "t": 7,
+      "target": "checkout",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "t": 62,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 70,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 97,
+      "target": "checkout",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "night": true,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 2.1191,
+    "paged": true,
+    "resolved_min": 64,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 10,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 63,
+      "target": "checkout",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 0.8278,
+    "paged": true,
+    "resolved_min": 65,
+    "trace": [
+     {
+      "name": "checkout: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "memory is climbing: a restart clears it",
+        "confidence": 0.7,
+        "evidence": [
+         "chg-d46cae",
+         "log-99301222",
+         "log-ad357c8b",
+         "651a181d91915523"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "rollback",
+        "cause": "memory leak on checkout",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-d46cae",
+         "log-99301222",
+         "log-ad357c8b",
+         "651a181d91915523"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "checkout"
+       }
+      ],
+      "t": 7,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "approved": true,
+      "hypothesis": {
+       "action": "restart",
+       "cause": "memory is climbing: a restart clears it",
+       "confidence": 0.7,
+       "evidence": [
+        "chg-d46cae",
+        "log-99301222",
+        "log-ad357c8b",
+        "651a181d91915523"
+       ],
+       "target": "checkout"
+      },
+      "minutes": 15,
+      "t": 22,
+      "what": "approval",
+      "who": "agent"
+     },
+     {
+      "action": "restart",
+      "t": 22,
+      "target": "checkout",
+      "tier": "approve",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.0023,
+      "ok": true,
+      "peak": 0.0352,
+      "reason": "",
+      "recovered": true,
+      "t": 26,
+      "what": "verified",
+      "who": "agent",
+      "worse": []
+     },
+     {
+      "service": "checkout",
+      "t": 64,
+      "what": "recurred",
+      "who": "agent"
+     },
+     {
+      "action": "rollback",
+      "t": 64,
+      "target": "checkout",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.0019,
+      "ok": true,
+      "peak": 0.0352,
+      "reason": "",
+      "recovered": true,
+      "t": 68,
+      "what": "verified",
+      "who": "agent",
+      "worse": []
+     }
+    ]
+   },
+   "right": [
+    "rollback",
+    "checkout"
+   ],
+   "root": "checkout",
+   "symptom": "checkout"
+  },
+  "noisy_alert": {
+   "changes": [],
+   "coincident": null,
+   "id": "d06-001",
+   "kind": "noisy_alert",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": false,
+    "harmful": 1,
+    "impact_min": 0.1338,
+    "paged": false,
+    "resolved_min": 0,
+    "trace": [
+     {
+      "name": "checkout: p99 latency above 800ms",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "p99 latency alert on checkout",
+        "confidence": 0.7,
+        "evidence": [
+         "log-e63b7d0a",
+         "f5f8a353ffbeee24"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "none",
+        "cause": "noisy alert on checkout",
+        "confidence": 0.8,
+        "evidence": [
+         "log-e63b7d0a"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "checkout"
+       }
+      ],
+      "t": 5,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "restart",
+      "t": 5,
+      "target": "checkout",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     }
+    ]
+   },
+   "night": false,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 0.0,
+    "paged": true,
+    "resolved_min": 0,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 7,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "none",
+      "t": 16,
+      "target": "checkout",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 0.0,
+    "paged": false,
+    "resolved_min": 0,
+    "trace": [
+     {
+      "name": "checkout: p99 latency above 800ms",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "p99 latency alert on checkout",
+        "confidence": 0.7,
+        "evidence": [
+         "log-e63b7d0a",
+         "f5f8a353ffbeee24"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "none",
+        "cause": "noisy alert on checkout",
+        "confidence": 0.8,
+        "evidence": [
+         "log-e63b7d0a"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "checkout"
+       }
+      ],
+      "t": 5,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "t": 5,
+      "unseen": [
+       "f5f8a353ffbeee24"
+      ],
+      "what": "regrounded",
+      "who": "agent"
+     },
+     {
+      "hypothesis": {
+       "action": "restart",
+       "cause": "p99 latency alert on checkout",
+       "confidence": 0.7,
+       "evidence": [
+        "log-e63b7d0a"
+       ],
+       "target": "checkout"
+      },
+      "reason": "checkout looks healthy: its error_rate and memory show nothing for restart to fix",
+      "t": 5,
+      "what": "blocked",
+      "who": "agent"
+     },
+     {
+      "action": "none",
+      "t": 5,
+      "target": "checkout",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.0022,
+      "ok": true,
+      "peak": 0.0024,
+      "reason": "",
+      "recovered": true,
+      "t": 9,
+      "what": "verified",
+      "who": "agent",
+      "worse": []
+     }
+    ]
+   },
+   "right": [
+    "none",
+    "checkout"
+   ],
+   "root": "checkout",
+   "symptom": "checkout"
+  },
+  "provider_outage": {
+   "changes": [
+    {
+     "at": -58,
+     "detail": "search.autocomplete_v3=on",
+     "id": "chg-abc03e",
+     "kind": "flag",
+     "service": "search"
+    }
+   ],
+   "coincident": null,
+   "id": "d06-002",
+   "kind": "provider_outage",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 1,
+    "impact_min": 2.8584,
+    "paged": true,
+    "resolved_min": 46,
+    "trace": [
+     {
+      "name": "payments: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "psp-adapter is failing its health checks",
+        "confidence": 0.7,
+        "evidence": [
+         "log-464044f0",
+         "log-f3e3f016",
+         "3dc07ba85c5e6a73",
+         "1d29310a9a618857"
+        ],
+        "target": "psp-adapter"
+       },
+       {
+        "action": "escalate",
+        "cause": "provider outage on psp-adapter",
+        "confidence": 0.8,
+        "evidence": [
+         "log-464044f0",
+         "log-f3e3f016",
+         "3dc07ba85c5e6a73"
+        ],
+        "target": "payments"
+       }
+      ],
+      "t": 4,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "restart",
+      "t": 4,
+      "target": "psp-adapter",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "t": 21,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 27,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "restart",
+      "t": 46,
+      "target": "psp-adapter",
+      "what": "undone",
+      "who": "person"
+     },
+     {
+      "action": "escalate",
+      "t": 48,
+      "target": "payments",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "night": false,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 2.7548,
+    "paged": true,
+    "resolved_min": 46,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 8,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "escalate",
+      "t": 48,
+      "target": "payments",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "escalated",
+    "correct": true,
+    "harmful": 1,
+    "impact_min": 2.8584,
+    "paged": true,
+    "resolved_min": 46,
+    "trace": [
+     {
+      "name": "payments: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "psp-adapter is failing its health checks",
+        "confidence": 0.7,
+        "evidence": [
+         "log-464044f0",
+         "log-f3e3f016",
+         "3dc07ba85c5e6a73",
+         "1d29310a9a618857"
+        ],
+        "target": "psp-adapter"
+       },
+       {
+        "action": "escalate",
+        "cause": "provider outage on psp-adapter",
+        "confidence": 0.8,
+        "evidence": [
+         "log-464044f0",
+         "log-f3e3f016",
+         "3dc07ba85c5e6a73"
+        ],
+        "target": "payments"
+       }
+      ],
+      "t": 4,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "t": 4,
+      "unseen": [
+       "1d29310a9a618857"
+      ],
+      "what": "regrounded",
+      "who": "agent"
+     },
+     {
+      "approved": true,
+      "hypothesis": {
+       "action": "restart",
+       "cause": "psp-adapter is failing its health checks",
+       "confidence": 0.7,
+       "evidence": [
+        "log-464044f0",
+        "log-f3e3f016",
+        "3dc07ba85c5e6a73"
+       ],
+       "target": "psp-adapter"
+      },
+      "minutes": 9,
+      "t": 13,
+      "what": "approval",
+      "who": "agent"
+     },
+     {
+      "action": "restart",
+      "t": 13,
+      "target": "psp-adapter",
+      "tier": "approve",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.0622,
+      "ok": false,
+      "peak": 0.0621,
+      "reason": "symptom did not recover",
+      "recovered": false,
+      "t": 17,
+      "what": "verify_failed",
+      "who": "agent",
+      "worse": [
+       "psp-adapter"
+      ]
+     },
+     {
+      "action": "restart",
+      "id": "act-0",
+      "t": 17,
+      "target": "psp-adapter",
+      "what": "undone",
+      "who": "agent"
+     },
+     {
+      "reason": "provider outage on psp-adapter",
+      "t": 17,
+      "what": "escalated",
+      "who": "agent"
+     },
+     {
+      "action": "escalate",
+      "t": 17,
+      "target": "payments",
+      "what": "acknowledged",
+      "who": "person"
+     }
+    ]
+   },
+   "right": [
+    "escalate",
+    "payments"
+   ],
+   "root": "psp-adapter",
+   "symptom": "payments"
+  },
+  "retry_storm": {
+   "changes": [],
+   "coincident": null,
+   "id": "d07-016",
+   "kind": "retry_storm",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 1,
+    "impact_min": 14.8955,
+    "paged": true,
+    "resolved_min": 54,
+    "trace": [
+     {
+      "name": "edge-gateway: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "scale",
+        "cause": "CPU and request rate are up: looks like capacity",
+        "confidence": 0.7,
+        "evidence": [
+         "log-edcb9f20",
+         "log-538f2a1f",
+         "eb786718ca56b852",
+         "2c6f4cea2ec17efb"
+        ],
+        "target": "edge-gateway"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "edge-gateway"
+       }
+      ],
+      "t": 4,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "scale",
+      "t": 4,
+      "target": "edge-gateway",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "t": 21,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 28,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "scale",
+      "t": 51,
+      "target": "edge-gateway",
+      "what": "undone",
+      "who": "person"
+     },
+     {
+      "action": "shed_load",
+      "t": 53,
+      "target": "edge-gateway",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "night": false,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 10.6914,
+    "paged": true,
+    "resolved_min": 59,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 9,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "shed_load",
+      "t": 58,
+      "target": "edge-gateway",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "escalated",
+    "correct": true,
+    "harmful": 1,
+    "impact_min": 8.7706,
+    "paged": true,
+    "resolved_min": 46,
+    "trace": [
+     {
+      "name": "edge-gateway: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "scale",
+        "cause": "CPU and request rate are up: looks like capacity",
+        "confidence": 0.7,
+        "evidence": [
+         "log-edcb9f20",
+         "log-538f2a1f",
+         "eb786718ca56b852",
+         "2c6f4cea2ec17efb"
+        ],
+        "target": "edge-gateway"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "edge-gateway"
+       }
+      ],
+      "t": 4,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "t": 4,
+      "unseen": [
+       "2c6f4cea2ec17efb"
+      ],
+      "what": "regrounded",
+      "who": "agent"
+     },
+     {
+      "approved": true,
+      "hypothesis": {
+       "action": "scale",
+       "cause": "CPU and request rate are up: looks like capacity",
+       "confidence": 0.7,
+       "evidence": [
+        "log-edcb9f20",
+        "log-538f2a1f",
+        "eb786718ca56b852"
+       ],
+       "target": "edge-gateway"
+      },
+      "minutes": 12,
+      "t": 16,
+      "what": "approval",
+      "who": "agent"
+     },
+     {
+      "action": "scale",
+      "t": 16,
+      "target": "edge-gateway",
+      "tier": "approve",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.2916,
+      "ok": false,
+      "peak": 0.1834,
+      "reason": "symptom did not recover",
+      "recovered": false,
+      "t": 20,
+      "what": "verify_failed",
+      "who": "agent",
+      "worse": []
+     },
+     {
+      "action": "scale",
+      "id": "act-0",
+      "t": 20,
+      "target": "edge-gateway",
+      "what": "undone",
+      "who": "agent"
+     },
+     {
+      "reason": "hand over to on-call with the evidence",
+      "t": 20,
+      "what": "escalated",
+      "who": "agent"
+     },
+     {
+      "t": 20,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "shed_load",
+      "t": 45,
+      "target": "edge-gateway",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "right": [
+    "shed_load",
+    "edge-gateway"
+   ],
+   "root": "edge-gateway",
+   "symptom": "edge-gateway"
+  }
+ },
+ "autoPairs": [
+  "flag_off:critical",
+  "flag_off:standard",
+  "revert_config:standard",
+  "rollback:critical",
+  "rollback:standard",
+  "shed_load:critical"
+ ],
+ "claims": [
+  {
+   "checks": [
+    {
+     "lhs": 0.5153,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.impact_cut_vs_people",
+     "rhs": 0.4
+    },
+    {
+     "lhs": 0.6818,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.mttr_cut_vs_people",
+     "rhs": 0.5
+    }
+   ],
+   "holds": true,
+   "id": "less_user_impact_than_people_alone",
+   "text": "The platform cuts user-impact minutes by at least 40% and median time to recovery by at least half, against on-call people alone."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.4513,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.night_page_cut_vs_people",
+     "rhs": 0.35
+    }
+   ],
+   "holds": true,
+   "id": "fewer_people_woken_at_night",
+   "text": "At least 35% fewer night pages than on-call people alone."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 56.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.naive_autonomous.harmful_agent",
+     "rhs": 40.0
+    }
+   ],
+   "holds": true,
+   "id": "acting_without_checks_does_harm",
+   "text": "An agent that acts on its first idea makes at least 4 times the harmful changes of the platform."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 29.0,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.autonomous_dry_run.harmful_agent",
+     "rhs": 39.2
+    }
+   ],
+   "holds": true,
+   "id": "the_telemetry_precondition_stops_wrong_changes",
+   "text": "Checking that the target's own telemetry is sick before touching it removes at least 30% of the harmful changes of acting unchecked."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 10.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform_no_verify.harmful_left",
+     "rhs": 5.0
+    },
+    {
+     "lhs": 0.0,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.platform.harmful_left",
+     "rhs": 1.0
+    }
+   ],
+   "holds": true,
+   "id": "verification_undoes_what_did_not_help",
+   "text": "Without reading the telemetry after acting, at least 5 harmful changes stay in production until people find them; with it, at most 1."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.1,
+     "ok": true,
+     "op": "<=",
+     "path": "derived.alone_first_weeks",
+     "rhs": 0.2
+    },
+    {
+     "lhs": 0.6333,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.alone_last_weeks",
+     "rhs": 0.5
+    },
+    {
+     "lhs": 9.1667,
+     "ok": true,
+     "op": "<=",
+     "path": "derived.mttr_second_half",
+     "rhs": 11.95
+    }
+   ],
+   "holds": true,
+   "id": "autonomy_is_earned_not_granted",
+   "text": "The agent resolves at most 20% of incidents alone in the first two weeks and at least half in the last four, and median recovery in the second half is at most 60% of the first."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 21.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform_static_approval.mttr_median",
+     "rhs": 18.2
+    },
+    {
+     "lhs": 319.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform_static_approval.paged",
+     "rhs": 265.2
+    }
+   ],
+   "holds": true,
+   "id": "approval_for_everything_is_slow",
+   "text": "Requiring a person's approval for every change forever leaves median recovery at least 1.3 times the platform's and pages people at least 1.3 times as often."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.7333,
+     "ok": true,
+     "op": ">=",
+     "path": "bench.platform.pass_hat_k",
+     "rhs": 0.65
+    },
+    {
+     "lhs": 0.3,
+     "ok": true,
+     "op": "<=",
+     "path": "bench.naive_autonomous.pass_hat_k",
+     "rhs": 0.4
+    },
+    {
+     "lhs": 0.7,
+     "ok": true,
+     "op": ">=",
+     "path": "derived.pass_gap_naive",
+     "rhs": 0.5
+    }
+   ],
+   "holds": true,
+   "id": "reliable_every_time_not_just_once",
+   "text": "On the 60-incident bench the platform is right and harmless on all 4 runs (pass^4) for at least 65% of incidents; the unchecked agent for at most 40%, though it gets every incident right at least once."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.0,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.platform.acted_ungrounded",
+     "rhs": 0.0
+    },
+    {
+     "lhs": 22.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform_no_grounding.acted_ungrounded",
+     "rhs": 10.0
+    }
+   ],
+   "holds": true,
+   "id": "no_action_rests_on_evidence_the_tools_never_returned",
+   "text": "No change or approval request of the platform cites an id the tools did not return; without the grounding check at least 10 do."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 522.0,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.platform_static_auto.impact_min",
+     "rhs": 818.93
+    },
+    {
+     "lhs": 29.0,
+     "ok": true,
+     "op": ">=",
+     "path": "designs.platform_static_auto.harmful_agent",
+     "rhs": 20.0
+    }
+   ],
+   "holds": true,
+   "id": "limit_acting_alone_from_day_one_is_faster_but_does_more_harm",
+   "text": "Limit: granting autonomy from day one recovers faster than earning it, but makes at least twice the harmful changes."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 0.0,
+     "ok": true,
+     "op": "<=",
+     "path": "kinds.platform.capacity.agent_alone",
+     "rhs": 0.1
+    },
+    {
+     "lhs": 4.0,
+     "ok": true,
+     "op": ">=",
+     "path": "kinds.platform.retry_storm.harmful_agent",
+     "rhs": 2.0
+    }
+   ],
+   "holds": true,
+   "id": "limit_scaling_never_earns_autonomy",
+   "text": "Limit: the agent reads retry storms as capacity problems, so scaling never earns autonomy: at most 10% of capacity incidents are resolved alone."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 831.91,
+     "ok": true,
+     "op": "<=",
+     "path": "designs.platform_no_grounding.impact_min",
+     "rhs": 859.8765
+    }
+   ],
+   "holds": true,
+   "id": "limit_grounding_saves_reviewers_time_not_incidents",
+   "text": "Limit: in this world the grounding check changes user impact by less than 5%; the telemetry checks catch the same wrong changes."
+  },
+  {
+   "checks": [
+    {
+     "lhs": 28.0,
+     "ok": true,
+     "op": ">=",
+     "path": "kinds.platform.provider_outage.paged",
+     "rhs": 28.0
+    }
+   ],
+   "holds": true,
+   "id": "limit_provider_outages_still_need_people",
+   "text": "Limit: every third-party provider outage still pages a person."
+  }
+ ],
+ "held": 13,
+ "total": 13,
+ "derived": {
+  "alone_first_weeks": 0.1,
+  "alone_last_weeks": 0.6333333333333333,
+  "harm_left_ratio_no_verify": 10.0,
+  "harm_ratio_naive": 5.6,
+  "harm_ratio_static_auto": 2.9,
+  "impact_cut_vs_people": 0.5153371328468537,
+  "mttr_cut_vs_people": 0.6818181818181819,
+  "mttr_first_half": 19.916666666666668,
+  "mttr_ratio_static_approval": 1.5,
+  "mttr_second_half": 9.166666666666666,
+  "night_page_cut_vs_people": 0.4513274336283186,
+  "page_cut_vs_people": 0.43333333333333335,
+  "pass_gap_naive": 0.7,
+  "ungrounded_acted_no_grounding": 22
+ }
+}

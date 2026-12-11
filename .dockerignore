@@ -1,0 +1,6 @@
+dashboard/node_modules
+dashboard/dist
+.git
+results
+docs
+**/__pycache__

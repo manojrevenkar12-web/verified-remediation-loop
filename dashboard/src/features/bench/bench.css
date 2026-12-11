@@ -1,0 +1,12 @@
+.bench { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s3); }
+.bench li { display: grid; grid-template-columns: 18em 1fr 13em; gap: var(--s4); align-items: center; font-size: var(--t-sm); }
+.bench-label { text-align: right; color: var(--muted); }
+.bench .lead .bench-label { color: var(--ink); font-weight: 700; }
+.bench-track { position: relative; height: var(--bar-h); background: linear-gradient(var(--line), var(--line)) center / 100% 1px no-repeat; }
+.bench-gap { position: absolute; top: 50%; height: 3px; margin-top: -1.5px; background: var(--harm-soft); }
+.bench-dot { position: absolute; top: 50%; width: var(--dot); height: var(--dot); margin: calc(var(--dot) / -2) 0 0 calc(var(--dot) / -2); border-radius: 50%; border: 2px solid var(--paper); }
+.bench-dot.hat { background: var(--verified); }
+.bench-dot.at { background: var(--other); }
+.bench-v { color: var(--muted); }
+.bench-v strong { color: var(--ink); }
+@media (max-width: 720px) { .bench li { grid-template-columns: 1fr; } .bench-label { text-align: left; } }

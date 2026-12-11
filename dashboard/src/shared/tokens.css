@@ -1,0 +1,60 @@
+/* One place for colour, type, space and motion. Components use these names, never raw values. */
+:root {
+  --page: #f2f4f7;
+  --paper: #ffffff;
+  --ink: #1b1f27;
+  --muted: #5b6472;
+  --line: #d7dce3;
+  --line-soft: #e7eaef;
+  --verified: #0b7285;
+  --verified-soft: #d9eef1;
+  --impact: #c26a00;
+  --impact-soft: #f6e7d2;
+  --harm: #b42318;
+  --harm-soft: #f8e1df;
+  --people: #4253b8;
+  --people-soft: #e2e6f7;
+  --other: #8a93a0;
+  --other-soft: #e6e9ee;
+
+  --font: "Schibsted Grotesk", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+  --t-xs: 12px;
+  --t-sm: 14px;
+  --t-md: 16px;
+  --t-lg: 20px;
+  --t-xl: 30px;
+  --t-2xl: 46px;
+  --lh-tight: 1.04;
+  --lh-body: 1.55;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 56px;
+  --s8: 88px;
+  --r1: 3px;
+  --r2: 6px;
+  --r3: 10px;
+  --bar-h: 16px;
+  --lane-h: 30px;
+  --dot: 11px;
+  --col-h: 110px;
+  --max: 1140px;
+  --measure: 66ch;
+
+  --dur-quick: 160ms;
+  --dur-std: 260ms;
+  --dur-lane: 900ms;
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+}
+
+* { box-sizing: border-box; }
+html { background: var(--page); color: var(--ink); font-family: var(--font); font-size: var(--t-md); line-height: var(--lh-body); }
+body { margin: 0; }
+code, .mono { font-family: var(--mono); font-size: 0.9em; }
+:focus-visible { outline: 2px solid var(--verified); outline-offset: 2px; border-radius: var(--r1); }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

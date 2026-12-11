@@ -1,0 +1,66 @@
+# The simulated world: one company's services on Grafana Cloud, its incidents, its on-call people and the models.
+# The platform never reads this file's truth; only vrl.sim and vrl.study do.
+seeds: {dev: 41, heldout: 97, bench: 7}
+weeks: 12
+incidents_per_week: 30
+night_share: 0.35          # incidents that start between 22:00 and 07:00 local time
+
+services:                   # name: [tier, depends on, stateless, has rate limiter]
+  edge-gateway: [critical, [checkout, search, account], true, true]
+  checkout: [critical, [cart, payments, inventory], true, true]
+  cart: [standard, [cart-db], true, false]
+  payments: [critical, [fraud-score, psp-adapter], true, true]
+  fraud-score: [standard, [], true, false]
+  psp-adapter: [critical, [], true, false]
+  inventory: [standard, [inventory-db], true, true]
+  search: [standard, [catalog, ranking], true, true]
+  catalog: [standard, [catalog-db], true, false]
+  ranking: [standard, [], true, false]
+  account: [standard, [auth], true, false]
+  auth: [critical, [], true, true]
+  notification: [standard, [], true, false]
+  cart-db: [critical, [], false, false]
+  inventory-db: [standard, [], false, false]
+  catalog-db: [standard, [], false, false]
+
+# Kinds of incident, how often they happen and what the right response is (truth, read only by sim and study).
+kinds:
+  bad_deploy:      {weight: 0.22, fix: rollback, impact: [0.06, 0.25]}
+  downstream:      {weight: 0.14, fix: rollback_dependency, impact: [0.04, 0.18]}
+  flag_regression: {weight: 0.10, fix: flag_off, impact: [0.03, 0.12]}
+  capacity:        {weight: 0.10, fix: scale, impact: [0.03, 0.15]}
+  retry_storm:     {weight: 0.07, fix: shed_load, impact: [0.06, 0.20]}
+  memory_leak:     {weight: 0.08, fix: rollback_or_restart, impact: [0.02, 0.10]}
+  bad_config:      {weight: 0.07, fix: revert_config, impact: [0.05, 0.20]}
+  noisy_alert:     {weight: 0.14, fix: none, impact: [0.0, 0.0]}
+  provider_outage: {weight: 0.08, fix: escalate, impact: [0.05, 0.30]}
+coincident_deploy: 0.45     # share of incidents with an unrelated deploy in the same window
+provider_recovery_min: [25, 80]
+noisy_resolves_min: [6, 20]
+leak_recurs_after_restart_min: 40
+worsen_factor: 1.6          # what a harmful action does to the impact rate until it is undone
+churn_impact: [0.01, 0.04]  # a needless rollback or restart of a healthy service hurts a little
+
+# The investigating model: how often it reads the evidence wrongly, per trap. Read only by vrl.sim.model.
+models:
+  sonnet-sim:
+    blame_coincident: 0.22    # names the unrelated deploy instead of the bad one
+    blame_caller: 0.30        # acts on the service with the symptom, not the failing dependency
+    act_on_noise: 0.35        # proposes a change for an alert with no user impact
+    storm_as_capacity: 0.55   # reads a retry storm as a capacity problem and scales
+    act_on_provider: 0.30     # rolls back the adapter during a provider outage
+    restart_leak: 0.45        # restarts a leaking service instead of rolling it back
+    other_slip: 0.04
+    second_right: 0.70        # when the first hypothesis is wrong, the second one is right
+    cite_unseen_when_wrong: 0.40   # a wrong hypothesis cites a trace or log id no tool returned
+    cite_unseen_when_right: 0.05
+    minutes: [2, 5]           # investigation time
+
+people:
+  ack_min: {day: [2, 7], night: [8, 22]}
+  investigate_min: {easy: [12, 30], hard: [25, 60]}
+  first_action_right: 0.86
+  review_min: {day: [2, 5], night: [6, 14]}   # reading an agent's proposal before approving it
+  catch_wrong_proposal: 0.55                  # a reviewer spots a wrong proposal
+  notice_unfixed_min: 15                      # how long until people notice an action that did not help
+  act_min: 2

@@ -1,0 +1,8 @@
+.kinds-wrap { overflow-x: auto; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r3); }
+.kinds { border-collapse: collapse; width: 100%; font-size: var(--t-sm); }
+.kinds th, .kinds td { text-align: left; padding: var(--s2) var(--s4); border-bottom: 1px solid var(--line-soft); white-space: nowrap; }
+.kinds thead th { color: var(--muted); font-weight: 500; }
+.kinds tbody th { font-weight: 500; }
+.kinds .lead { color: var(--verified); font-weight: 700; }
+.kinds .harm { color: var(--harm); font-weight: 700; }
+.alone { display: inline-block; height: 8px; max-width: 80px; background: var(--verified); border-radius: var(--r1); margin-right: var(--s2); vertical-align: middle; }
