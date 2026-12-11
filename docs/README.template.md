@@ -49,7 +49,8 @@ What the numbers say:
   forever, leaves median recovery at {{m_sa}} minutes and {{pg_sa}} pages.
 - **Reliable every time, not once.** On a fixed bench of {{b_n_inc}} incidents run {{k}} times, the platform is right
   and harmless on every run (pass^{{k}}) for {{b_l}} of them. The unchecked agent gets {{b_n_at}} right at least once
-  and {{b_n}} every time: the gap o11y-bench ranks by.
+  and {{b_n}} every time: the gap o11y-bench ranks by. The bench is the same fixed set in every run, so it is not
+  held-out evidence.
 - **No claim rests on evidence the tools never returned.** A cited trace or log id must be in what the tools gave back
   in this investigation. Without the check, {{ug}} changes and approval requests cited ids that did not exist;
   reviewers lose minutes chasing them.
@@ -64,6 +65,9 @@ What the numbers say:
 
 ### Limits (measured, not hidden)
 
+- **The first weeks were not as quiet as claimed.** The claim that the agent would resolve at most 20% of incidents
+  alone in the first two weeks failed ({{a_first}}): noisy alerts need no autonomy and were counted. See
+  `docs/adr/0004-the-first-weeks-were-not-as-quiet-as-claimed.md`.
 - **Granting autonomy from day one is faster.** {{i_auto}} user-impact minutes and a median of {{m_auto}} minutes,
   but {{h_auto}} harmful changes against {{h_l}}. Earning autonomy trades speed in the first weeks for that; whether
   the trade is worth it is the customer's call, which is why it is a setting.

@@ -1,0 +1,3513 @@
+{
+ "auto_pair_names": {
+  "assist_only": [],
+  "autonomous_dry_run": [
+   "flag_off:critical",
+   "flag_off:standard",
+   "restart:critical",
+   "restart:standard",
+   "revert_config:critical",
+   "revert_config:standard",
+   "rollback:critical",
+   "rollback:standard",
+   "scale:critical",
+   "scale:standard",
+   "shed_load:critical",
+   "shed_load:standard"
+  ],
+  "naive_autonomous": [
+   "flag_off:critical",
+   "flag_off:standard",
+   "restart:critical",
+   "restart:standard",
+   "revert_config:critical",
+   "revert_config:standard",
+   "rollback:critical",
+   "rollback:standard",
+   "scale:critical",
+   "scale:standard",
+   "shed_load:critical",
+   "shed_load:standard"
+  ],
+  "people_only": [],
+  "platform": [
+   "flag_off:critical",
+   "flag_off:standard",
+   "revert_config:standard",
+   "rollback:critical",
+   "rollback:standard"
+  ],
+  "platform_no_grounding": [
+   "flag_off:critical",
+   "flag_off:standard",
+   "revert_config:standard",
+   "rollback:critical",
+   "rollback:standard"
+  ],
+  "platform_no_verify": [
+   "flag_off:critical",
+   "flag_off:standard",
+   "revert_config:standard",
+   "rollback:critical",
+   "rollback:standard"
+  ],
+  "platform_static_approval": [],
+  "platform_static_auto": [
+   "flag_off:critical",
+   "flag_off:standard",
+   "restart:critical",
+   "restart:standard",
+   "revert_config:critical",
+   "revert_config:standard",
+   "rollback:critical",
+   "rollback:standard",
+   "scale:critical",
+   "scale:standard",
+   "shed_load:critical",
+   "shed_load:standard"
+  ]
+ },
+ "auto_pairs": {
+  "assist_only": {
+   "0": 0,
+   "1": 0,
+   "10": 0,
+   "11": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "autonomous_dry_run": {
+   "0": 8,
+   "1": 10,
+   "10": 12,
+   "11": 12,
+   "2": 10,
+   "3": 10,
+   "4": 12,
+   "5": 12,
+   "6": 12,
+   "7": 12,
+   "8": 12,
+   "9": 12
+  },
+  "naive_autonomous": {
+   "0": 9,
+   "1": 9,
+   "10": 12,
+   "11": 12,
+   "2": 10,
+   "3": 10,
+   "4": 12,
+   "5": 12,
+   "6": 12,
+   "7": 12,
+   "8": 12,
+   "9": 12
+  },
+  "people_only": {
+   "0": 0,
+   "1": 0,
+   "10": 0,
+   "11": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "platform": {
+   "0": 0,
+   "1": 1,
+   "10": 5,
+   "11": 5,
+   "2": 2,
+   "3": 2,
+   "4": 2,
+   "5": 2,
+   "6": 3,
+   "7": 4,
+   "8": 4,
+   "9": 5
+  },
+  "platform_no_grounding": {
+   "0": 0,
+   "1": 1,
+   "10": 5,
+   "11": 5,
+   "2": 2,
+   "3": 2,
+   "4": 2,
+   "5": 2,
+   "6": 3,
+   "7": 4,
+   "8": 4,
+   "9": 5
+  },
+  "platform_no_verify": {
+   "0": 0,
+   "1": 0,
+   "10": 5,
+   "11": 5,
+   "2": 2,
+   "3": 2,
+   "4": 2,
+   "5": 2,
+   "6": 3,
+   "7": 4,
+   "8": 4,
+   "9": 5
+  },
+  "platform_static_approval": {
+   "0": 0,
+   "1": 0,
+   "10": 0,
+   "11": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "platform_static_auto": {
+   "0": 9,
+   "1": 11,
+   "10": 12,
+   "11": 12,
+   "2": 11,
+   "3": 11,
+   "4": 12,
+   "5": 12,
+   "6": 12,
+   "7": 12,
+   "8": 12,
+   "9": 12
+  }
+ },
+ "bench": {
+  "autonomous_dry_run": {
+   "k": 4,
+   "n": 60,
+   "pass_at_1": 0.75,
+   "pass_at_k": 1.0,
+   "pass_hat_k": 0.48333333333333334
+  },
+  "naive_autonomous": {
+   "k": 4,
+   "n": 60,
+   "pass_at_1": 0.6833333333333333,
+   "pass_at_k": 1.0,
+   "pass_hat_k": 0.3
+  },
+  "platform": {
+   "k": 4,
+   "n": 60,
+   "pass_at_1": 0.9,
+   "pass_at_k": 1.0,
+   "pass_hat_k": 0.7333333333333333
+  },
+  "platform_no_grounding": {
+   "k": 4,
+   "n": 60,
+   "pass_at_1": 0.9,
+   "pass_at_k": 1.0,
+   "pass_hat_k": 0.7333333333333333
+  },
+  "platform_no_verify": {
+   "k": 4,
+   "n": 60,
+   "pass_at_1": 0.75,
+   "pass_at_k": 1.0,
+   "pass_hat_k": 0.48333333333333334
+  }
+ },
+ "derived": {
+  "alone_first_weeks": 0.25,
+  "alone_last_weeks": 0.5583333333333333,
+  "harm_left_ratio_no_verify": 11.0,
+  "harm_ratio_naive": 6.181818181818182,
+  "harm_ratio_static_auto": 2.5454545454545454,
+  "impact_cut_vs_people": 0.47258391404536493,
+  "mttr_cut_vs_people": 0.6521739130434783,
+  "mttr_first_half": 21.5,
+  "mttr_ratio_static_approval": 1.5625,
+  "mttr_second_half": 12.0,
+  "night_page_cut_vs_people": 0.4453781512605042,
+  "page_cut_vs_people": 0.43333333333333335,
+  "pass_gap_naive": 0.7,
+  "ungrounded_acted_no_grounding": 22
+ },
+ "designs": {
+  "assist_only": {
+   "acted_ungrounded": 0,
+   "agent_alone": 0.0,
+   "approvals": 0,
+   "blocked_dry_run": 0,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 32,
+   "harmful_agent": 0,
+   "harmful_left": 0,
+   "impact_min": 1475.45,
+   "impacting": 304,
+   "incidents": 360,
+   "mttr_median": 28.0,
+   "mttr_p90": 61.0,
+   "night_pages": 119,
+   "paged": 360,
+   "staff_hours": 58.1,
+   "undone_by_agent": 0
+  },
+  "autonomous_dry_run": {
+   "acted_ungrounded": 44,
+   "agent_alone": 0.7222222222222222,
+   "approvals": 0,
+   "blocked_dry_run": 40,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 31,
+   "harmful_agent": 28,
+   "harmful_left": 28,
+   "impact_min": 945.25,
+   "impacting": 304,
+   "incidents": 360,
+   "mttr_median": 7.0,
+   "mttr_p90": 67.39999999999998,
+   "night_pages": 32,
+   "paged": 100,
+   "staff_hours": 35.9,
+   "undone_by_agent": 0
+  },
+  "naive_autonomous": {
+   "acted_ungrounded": 56,
+   "agent_alone": 0.6888888888888889,
+   "approvals": 0,
+   "blocked_dry_run": 0,
+   "correct": 0.9361111111111111,
+   "dropped_ungrounded": 0,
+   "harmful": 73,
+   "harmful_agent": 68,
+   "harmful_left": 68,
+   "impact_min": 1022.1,
+   "impacting": 304,
+   "incidents": 360,
+   "mttr_median": 8.0,
+   "mttr_p90": 67.39999999999998,
+   "night_pages": 36,
+   "paged": 112,
+   "staff_hours": 39.08,
+   "undone_by_agent": 0
+  },
+  "people_only": {
+   "acted_ungrounded": 0,
+   "agent_alone": 0.0,
+   "approvals": 0,
+   "blocked_dry_run": 0,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 27,
+   "harmful_agent": 0,
+   "harmful_left": 0,
+   "impact_min": 1800.95,
+   "impacting": 304,
+   "incidents": 360,
+   "mttr_median": 46.0,
+   "mttr_p90": 70.0,
+   "night_pages": 119,
+   "paged": 360,
+   "staff_hours": 188.6,
+   "undone_by_agent": 0
+  },
+  "platform": {
+   "acted_ungrounded": 0,
+   "agent_alone": 0.43333333333333335,
+   "approvals": 185,
+   "blocked_dry_run": 40,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 14,
+   "harmful_agent": 11,
+   "harmful_left": 0,
+   "impact_min": 949.85,
+   "impacting": 304,
+   "incidents": 360,
+   "mttr_median": 16.0,
+   "mttr_p90": 59.69999999999999,
+   "night_pages": 66,
+   "paged": 204,
+   "staff_hours": 42.03,
+   "undone_by_agent": 20
+  },
+  "platform_no_grounding": {
+   "acted_ungrounded": 22,
+   "agent_alone": 0.43333333333333335,
+   "approvals": 185,
+   "blocked_dry_run": 40,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 14,
+   "harmful_agent": 11,
+   "harmful_left": 0,
+   "impact_min": 966.53,
+   "impacting": 304,
+   "incidents": 360,
+   "mttr_median": 16.0,
+   "mttr_p90": 60.69999999999999,
+   "night_pages": 66,
+   "paged": 204,
+   "staff_hours": 45.37,
+   "undone_by_agent": 20
+  },
+  "platform_no_verify": {
+   "acted_ungrounded": 0,
+   "agent_alone": 0.41944444444444445,
+   "approvals": 181,
+   "blocked_dry_run": 40,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 14,
+   "harmful_agent": 11,
+   "harmful_left": 11,
+   "impact_min": 1064.06,
+   "impacting": 304,
+   "incidents": 360,
+   "mttr_median": 16.0,
+   "mttr_p90": 69.0,
+   "night_pages": 68,
+   "paged": 209,
+   "staff_hours": 53.35,
+   "undone_by_agent": 0
+  },
+  "platform_static_approval": {
+   "acted_ungrounded": 0,
+   "agent_alone": 0.14722222222222223,
+   "approvals": 307,
+   "blocked_dry_run": 40,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 14,
+   "harmful_agent": 11,
+   "harmful_left": 0,
+   "impact_min": 1129.61,
+   "impacting": 304,
+   "incidents": 360,
+   "mttr_median": 25.0,
+   "mttr_p90": 61.0,
+   "night_pages": 105,
+   "paged": 307,
+   "staff_hours": 54.48,
+   "undone_by_agent": 20
+  },
+  "platform_static_auto": {
+   "acted_ungrounded": 0,
+   "agent_alone": 0.8444444444444444,
+   "approvals": 0,
+   "blocked_dry_run": 40,
+   "correct": 1.0,
+   "dropped_ungrounded": 0,
+   "harmful": 29,
+   "harmful_agent": 28,
+   "harmful_left": 0,
+   "impact_min": 670.68,
+   "impacting": 304,
+   "incidents": 360,
+   "mttr_median": 7.0,
+   "mttr_p90": 50.0,
+   "night_pages": 16,
+   "paged": 56,
+   "staff_hours": 16.1,
+   "undone_by_agent": 57
+  }
+ },
+ "examples": {
+  "bad_deploy": {
+   "changes": [
+    {
+     "at": -33,
+     "detail": "search.autocomplete_v3=on",
+     "id": "chg-eefccc",
+     "kind": "flag",
+     "service": "search"
+    },
+    {
+     "at": -12,
+     "detail": "v5.14.8",
+     "id": "chg-2cb1a3",
+     "kind": "deploy",
+     "service": "catalog"
+    },
+    {
+     "at": -3,
+     "detail": "v8.15.3",
+     "id": "chg-7ad43c",
+     "kind": "deploy",
+     "service": "ranking"
+    }
+   ],
+   "coincident": "catalog",
+   "id": "h06-016",
+   "kind": "bad_deploy",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 1,
+    "impact_min": 5.6705,
+    "paged": true,
+    "resolved_min": 43,
+    "trace": [
+     {
+      "name": "ranking: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "rollback",
+        "cause": "a deploy landed on catalog just before the alert",
+        "confidence": 0.7,
+        "evidence": [
+         "chg-2cb1a3",
+         "log-7d5e77ba"
+        ],
+        "target": "catalog"
+       },
+       {
+        "action": "rollback",
+        "cause": "bad deploy on ranking",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-7ad43c",
+         "log-8bace11f",
+         "log-5fb02fce",
+         "9fb3c6291f4a8852"
+        ],
+        "target": "ranking"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "ranking"
+       }
+      ],
+      "t": 6,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "rollback",
+      "t": 6,
+      "target": "catalog",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "t": 23,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 26,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 40,
+      "target": "catalog",
+      "what": "undone",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 42,
+      "target": "ranking",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "night": false,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 4.6214,
+    "paged": true,
+    "resolved_min": 36,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 5,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 35,
+      "target": "ranking",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 0.8986,
+    "paged": false,
+    "resolved_min": 7,
+    "trace": [
+     {
+      "name": "ranking: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "rollback",
+        "cause": "a deploy landed on catalog just before the alert",
+        "confidence": 0.7,
+        "evidence": [
+         "chg-2cb1a3",
+         "log-7d5e77ba"
+        ],
+        "target": "catalog"
+       },
+       {
+        "action": "rollback",
+        "cause": "bad deploy on ranking",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-7ad43c",
+         "log-8bace11f",
+         "log-5fb02fce",
+         "9fb3c6291f4a8852"
+        ],
+        "target": "ranking"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "ranking"
+       }
+      ],
+      "t": 6,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "hypothesis": {
+       "action": "rollback",
+       "cause": "a deploy landed on catalog just before the alert",
+       "confidence": 0.7,
+       "evidence": [
+        "chg-2cb1a3",
+        "log-7d5e77ba"
+       ],
+       "target": "catalog"
+      },
+      "reason": "catalog looks healthy: its error_rate show nothing for rollback to fix",
+      "t": 6,
+      "what": "blocked",
+      "who": "agent"
+     },
+     {
+      "action": "rollback",
+      "t": 6,
+      "target": "ranking",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.0018,
+      "ok": true,
+      "peak": 0.1306,
+      "reason": "",
+      "recovered": true,
+      "t": 10,
+      "what": "verified",
+      "who": "agent",
+      "worse": []
+     }
+    ]
+   },
+   "right": [
+    "rollback",
+    "ranking"
+   ],
+   "root": "ranking",
+   "symptom": "ranking"
+  },
+  "downstream": {
+   "changes": [
+    {
+     "at": -44,
+     "detail": "search.autocomplete_v3=on",
+     "id": "chg-95ab05",
+     "kind": "flag",
+     "service": "search"
+    },
+    {
+     "at": -14,
+     "detail": "v7.22.1",
+     "id": "chg-c8fe58",
+     "kind": "deploy",
+     "service": "cart"
+    },
+    {
+     "at": -8,
+     "detail": "v3.9.3",
+     "id": "chg-b369bd",
+     "kind": "deploy",
+     "service": "search"
+    }
+   ],
+   "coincident": "cart",
+   "id": "h07-002",
+   "kind": "downstream",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 1.0674,
+    "paged": false,
+    "resolved_min": 6,
+    "trace": [
+     {
+      "name": "edge-gateway: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "rollback",
+        "cause": "downstream on search",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-95ab05",
+         "chg-b369bd",
+         "log-38418067",
+         "log-84d1d055",
+         "ba771a2e44251504"
+        ],
+        "target": "search"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "edge-gateway"
+       }
+      ],
+      "t": 5,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "rollback",
+      "t": 5,
+      "target": "search",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     }
+    ]
+   },
+   "night": true,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 12.2745,
+    "paged": true,
+    "resolved_min": 69,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 19,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 68,
+      "target": "search",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 1.0674,
+    "paged": false,
+    "resolved_min": 6,
+    "trace": [
+     {
+      "name": "edge-gateway: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "rollback",
+        "cause": "downstream on search",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-95ab05",
+         "chg-b369bd",
+         "log-38418067",
+         "log-84d1d055",
+         "ba771a2e44251504"
+        ],
+        "target": "search"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "edge-gateway"
+       }
+      ],
+      "t": 5,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "rollback",
+      "t": 5,
+      "target": "search",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.0019,
+      "ok": true,
+      "peak": 0.1803,
+      "reason": "",
+      "recovered": true,
+      "t": 9,
+      "what": "verified",
+      "who": "agent",
+      "worse": []
+     }
+    ]
+   },
+   "right": [
+    "rollback",
+    "search"
+   ],
+   "root": "search",
+   "symptom": "edge-gateway"
+  },
+  "memory_leak": {
+   "changes": [
+    {
+     "at": -316,
+     "detail": "v4.12.7",
+     "id": "chg-8c6671",
+     "kind": "deploy",
+     "service": "notification"
+    },
+    {
+     "at": -7,
+     "detail": "v3.12.0",
+     "id": "chg-5f5cdb",
+     "kind": "deploy",
+     "service": "auth"
+    }
+   ],
+   "coincident": "auth",
+   "id": "h06-020",
+   "kind": "memory_leak",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 2.2995,
+    "paged": true,
+    "resolved_min": 94,
+    "trace": [
+     {
+      "name": "notification: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "memory is climbing: a restart clears it",
+        "confidence": 0.7,
+        "evidence": [
+         "chg-8c6671",
+         "log-4e6bf7a6",
+         "log-c2362a38",
+         "f4de1abfdea87837"
+        ],
+        "target": "notification"
+       },
+       {
+        "action": "rollback",
+        "cause": "memory leak on notification",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-8c6671",
+         "log-4e6bf7a6",
+         "log-c2362a38",
+         "f4de1abfdea87837"
+        ],
+        "target": "notification"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "notification"
+       }
+      ],
+      "t": 5,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "restart",
+      "t": 5,
+      "target": "notification",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "t": 60,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 67,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 93,
+      "target": "notification",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "night": false,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 2.5976,
+    "paged": true,
+    "resolved_min": 61,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 9,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "rollback",
+      "t": 60,
+      "target": "notification",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 0.8091,
+    "paged": true,
+    "resolved_min": 59,
+    "trace": [
+     {
+      "name": "notification: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "memory is climbing: a restart clears it",
+        "confidence": 0.7,
+        "evidence": [
+         "chg-8c6671",
+         "log-4e6bf7a6",
+         "log-c2362a38",
+         "f4de1abfdea87837"
+        ],
+        "target": "notification"
+       },
+       {
+        "action": "rollback",
+        "cause": "memory leak on notification",
+        "confidence": 0.8,
+        "evidence": [
+         "chg-8c6671",
+         "log-4e6bf7a6",
+         "log-c2362a38",
+         "f4de1abfdea87837"
+        ],
+        "target": "notification"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "notification"
+       }
+      ],
+      "t": 5,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "approved": true,
+      "hypothesis": {
+       "action": "restart",
+       "cause": "memory is climbing: a restart clears it",
+       "confidence": 0.7,
+       "evidence": [
+        "chg-8c6671",
+        "log-4e6bf7a6",
+        "log-c2362a38",
+        "f4de1abfdea87837"
+       ],
+       "target": "notification"
+      },
+      "minutes": 11,
+      "t": 16,
+      "what": "approval",
+      "who": "agent"
+     },
+     {
+      "action": "restart",
+      "t": 16,
+      "target": "notification",
+      "tier": "approve",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.002,
+      "ok": true,
+      "peak": 0.0449,
+      "reason": "",
+      "recovered": true,
+      "t": 20,
+      "what": "verified",
+      "who": "agent",
+      "worse": []
+     },
+     {
+      "service": "notification",
+      "t": 58,
+      "what": "recurred",
+      "who": "agent"
+     },
+     {
+      "action": "rollback",
+      "t": 58,
+      "target": "notification",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.0024,
+      "ok": true,
+      "peak": 0.0449,
+      "reason": "",
+      "recovered": true,
+      "t": 62,
+      "what": "verified",
+      "who": "agent",
+      "worse": []
+     }
+    ]
+   },
+   "right": [
+    "rollback",
+    "notification"
+   ],
+   "root": "notification",
+   "symptom": "notification"
+  },
+  "noisy_alert": {
+   "changes": [],
+   "coincident": null,
+   "id": "h06-013",
+   "kind": "noisy_alert",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": false,
+    "harmful": 1,
+    "impact_min": 0.1156,
+    "paged": false,
+    "resolved_min": 0,
+    "trace": [
+     {
+      "name": "cart: p99 latency above 800ms",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "p99 latency alert on cart",
+        "confidence": 0.7,
+        "evidence": [
+         "log-2c665537",
+         "789b672fb0e1afae"
+        ],
+        "target": "cart"
+       },
+       {
+        "action": "none",
+        "cause": "noisy alert on cart",
+        "confidence": 0.8,
+        "evidence": [
+         "log-2c665537"
+        ],
+        "target": "cart"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "cart"
+       }
+      ],
+      "t": 7,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "restart",
+      "t": 7,
+      "target": "cart",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     }
+    ]
+   },
+   "night": false,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 0.0,
+    "paged": true,
+    "resolved_min": 0,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 7,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "none",
+      "t": 17,
+      "target": "cart",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 0.0,
+    "paged": false,
+    "resolved_min": 0,
+    "trace": [
+     {
+      "name": "cart: p99 latency above 800ms",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "p99 latency alert on cart",
+        "confidence": 0.7,
+        "evidence": [
+         "log-2c665537",
+         "789b672fb0e1afae"
+        ],
+        "target": "cart"
+       },
+       {
+        "action": "none",
+        "cause": "noisy alert on cart",
+        "confidence": 0.8,
+        "evidence": [
+         "log-2c665537"
+        ],
+        "target": "cart"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "cart"
+       }
+      ],
+      "t": 7,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "t": 7,
+      "unseen": [
+       "789b672fb0e1afae"
+      ],
+      "what": "regrounded",
+      "who": "agent"
+     },
+     {
+      "hypothesis": {
+       "action": "restart",
+       "cause": "p99 latency alert on cart",
+       "confidence": 0.7,
+       "evidence": [
+        "log-2c665537"
+       ],
+       "target": "cart"
+      },
+      "reason": "cart looks healthy: its error_rate and memory show nothing for restart to fix",
+      "t": 7,
+      "what": "blocked",
+      "who": "agent"
+     },
+     {
+      "action": "none",
+      "t": 7,
+      "target": "cart",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.002,
+      "ok": true,
+      "peak": 0.0024,
+      "reason": "",
+      "recovered": true,
+      "t": 11,
+      "what": "verified",
+      "who": "agent",
+      "worse": []
+     }
+    ]
+   },
+   "right": [
+    "none",
+    "cart"
+   ],
+   "root": "cart",
+   "symptom": "cart"
+  },
+  "provider_outage": {
+   "changes": [],
+   "coincident": null,
+   "id": "h06-002",
+   "kind": "provider_outage",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 1,
+    "impact_min": 15.6196,
+    "paged": true,
+    "resolved_min": 65,
+    "trace": [
+     {
+      "name": "payments: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "psp-adapter is failing its health checks",
+        "confidence": 0.7,
+        "evidence": [
+         "log-6f5919ee",
+         "log-73174590",
+         "a0b9c4f4062baded"
+        ],
+        "target": "psp-adapter"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "payments"
+       }
+      ],
+      "t": 6,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "restart",
+      "t": 6,
+      "target": "psp-adapter",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "t": 23,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 35,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "restart",
+      "t": 50,
+      "target": "psp-adapter",
+      "what": "undone",
+      "who": "person"
+     },
+     {
+      "action": "escalate",
+      "t": 52,
+      "target": "payments",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "night": true,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 15.5132,
+    "paged": true,
+    "resolved_min": 65,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 14,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "escalate",
+      "t": 47,
+      "target": "payments",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "escalated",
+    "correct": true,
+    "harmful": 1,
+    "impact_min": 15.6196,
+    "paged": true,
+    "resolved_min": 65,
+    "trace": [
+     {
+      "name": "payments: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "restart",
+        "cause": "psp-adapter is failing its health checks",
+        "confidence": 0.7,
+        "evidence": [
+         "log-6f5919ee",
+         "log-73174590",
+         "a0b9c4f4062baded"
+        ],
+        "target": "psp-adapter"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "payments"
+       }
+      ],
+      "t": 6,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "approved": true,
+      "hypothesis": {
+       "action": "restart",
+       "cause": "psp-adapter is failing its health checks",
+       "confidence": 0.7,
+       "evidence": [
+        "log-6f5919ee",
+        "log-73174590",
+        "a0b9c4f4062baded"
+       ],
+       "target": "psp-adapter"
+      },
+      "minutes": 22,
+      "t": 28,
+      "what": "approval",
+      "who": "agent"
+     },
+     {
+      "action": "restart",
+      "t": 28,
+      "target": "psp-adapter",
+      "tier": "approve",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.2404,
+      "ok": false,
+      "peak": 0.2408,
+      "reason": "symptom did not recover",
+      "recovered": false,
+      "t": 32,
+      "what": "verify_failed",
+      "who": "agent",
+      "worse": []
+     },
+     {
+      "action": "restart",
+      "id": "act-0",
+      "t": 32,
+      "target": "psp-adapter",
+      "what": "undone",
+      "who": "agent"
+     },
+     {
+      "reason": "hand over to on-call with the evidence",
+      "t": 32,
+      "what": "escalated",
+      "who": "agent"
+     },
+     {
+      "action": "escalate",
+      "t": 32,
+      "target": "payments",
+      "what": "acknowledged",
+      "who": "person"
+     }
+    ]
+   },
+   "right": [
+    "escalate",
+    "payments"
+   ],
+   "root": "psp-adapter",
+   "symptom": "payments"
+  },
+  "retry_storm": {
+   "changes": [
+    {
+     "at": -88,
+     "detail": "search.autocomplete_v3=on",
+     "id": "chg-7b02fd",
+     "kind": "flag",
+     "service": "search"
+    },
+    {
+     "at": -5,
+     "detail": "v2.26.5",
+     "id": "chg-17d961",
+     "kind": "deploy",
+     "service": "account"
+    }
+   ],
+   "coincident": "account",
+   "id": "h07-009",
+   "kind": "retry_storm",
+   "naive_autonomous": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 1,
+    "impact_min": 6.2029,
+    "paged": true,
+    "resolved_min": 53,
+    "trace": [
+     {
+      "name": "checkout: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "scale",
+        "cause": "CPU and request rate are up: looks like capacity",
+        "confidence": 0.7,
+        "evidence": [
+         "log-e68263e8",
+         "log-390ab180",
+         "d937d143d24cbef2"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "shed_load",
+        "cause": "retry storm on checkout",
+        "confidence": 0.8,
+        "evidence": [
+         "log-e68263e8",
+         "log-390ab180",
+         "d937d143d24cbef2"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "checkout"
+       }
+      ],
+      "t": 6,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "action": "scale",
+      "t": 6,
+      "target": "checkout",
+      "tier": "auto",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "t": 23,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 27,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "scale",
+      "t": 50,
+      "target": "checkout",
+      "what": "undone",
+      "who": "person"
+     },
+     {
+      "action": "shed_load",
+      "t": 52,
+      "target": "checkout",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "night": false,
+   "people_only": {
+    "agent_status": "",
+    "correct": true,
+    "harmful": 0,
+    "impact_min": 4.2967,
+    "paged": true,
+    "resolved_min": 55,
+    "trace": [
+     {
+      "t": 2,
+      "what": "paged",
+      "who": "person"
+     },
+     {
+      "t": 6,
+      "what": "investigating",
+      "who": "person"
+     },
+     {
+      "action": "shed_load",
+      "t": 54,
+      "target": "checkout",
+      "what": "acted",
+      "who": "person"
+     }
+    ]
+   },
+   "platform": {
+    "agent_status": "closed",
+    "correct": true,
+    "harmful": 1,
+    "impact_min": 1.7499,
+    "paged": true,
+    "resolved_min": 20,
+    "trace": [
+     {
+      "name": "checkout: error-rate SLO burning fast",
+      "t": 2,
+      "what": "alert",
+      "who": "agent"
+     },
+     {
+      "hypotheses": [
+       {
+        "action": "scale",
+        "cause": "CPU and request rate are up: looks like capacity",
+        "confidence": 0.7,
+        "evidence": [
+         "log-e68263e8",
+         "log-390ab180",
+         "d937d143d24cbef2"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "shed_load",
+        "cause": "retry storm on checkout",
+        "confidence": 0.8,
+        "evidence": [
+         "log-e68263e8",
+         "log-390ab180",
+         "d937d143d24cbef2"
+        ],
+        "target": "checkout"
+       },
+       {
+        "action": "escalate",
+        "cause": "hand over to on-call with the evidence",
+        "confidence": 0.2,
+        "evidence": [],
+        "target": "checkout"
+       }
+      ],
+      "t": 6,
+      "what": "investigated",
+      "who": "agent"
+     },
+     {
+      "approved": true,
+      "hypothesis": {
+       "action": "scale",
+       "cause": "CPU and request rate are up: looks like capacity",
+       "confidence": 0.7,
+       "evidence": [
+        "log-e68263e8",
+        "log-390ab180",
+        "d937d143d24cbef2"
+       ],
+       "target": "checkout"
+      },
+      "minutes": 6,
+      "t": 12,
+      "what": "approval",
+      "who": "agent"
+     },
+     {
+      "action": "scale",
+      "t": 12,
+      "target": "checkout",
+      "tier": "approve",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.1271,
+      "ok": false,
+      "peak": 0.0804,
+      "reason": "symptom did not recover",
+      "recovered": false,
+      "t": 16,
+      "what": "verify_failed",
+      "who": "agent",
+      "worse": [
+       "edge-gateway"
+      ]
+     },
+     {
+      "action": "scale",
+      "id": "act-0",
+      "t": 16,
+      "target": "checkout",
+      "what": "undone",
+      "who": "agent"
+     },
+     {
+      "approved": true,
+      "hypothesis": {
+       "action": "shed_load",
+       "cause": "retry storm on checkout",
+       "confidence": 0.8,
+       "evidence": [
+        "log-e68263e8",
+        "log-390ab180",
+        "d937d143d24cbef2"
+       ],
+       "target": "checkout"
+      },
+      "minutes": 3,
+      "t": 19,
+      "what": "approval",
+      "who": "agent"
+     },
+     {
+      "action": "shed_load",
+      "t": 19,
+      "target": "checkout",
+      "tier": "approve",
+      "what": "acted",
+      "who": "agent"
+     },
+     {
+      "error_rate": 0.0019,
+      "ok": true,
+      "peak": 0.0804,
+      "reason": "",
+      "recovered": true,
+      "t": 23,
+      "what": "verified",
+      "who": "agent",
+      "worse": []
+     }
+    ]
+   },
+   "right": [
+    "shed_load",
+    "checkout"
+   ],
+   "root": "checkout",
+   "symptom": "checkout"
+  }
+ },
+ "kinds": {
+  "assist_only": {
+   "bad_config": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 91.07,
+    "mttr_median": 25.5,
+    "n": 26,
+    "paged": 26
+   },
+   "bad_deploy": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 240.6,
+    "mttr_median": 20.0,
+    "n": 68,
+    "paged": 68
+   },
+   "capacity": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 71.63,
+    "mttr_median": 20.5,
+    "n": 32,
+    "paged": 32
+   },
+   "downstream": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 183.88,
+    "mttr_median": 29.0,
+    "n": 54,
+    "paged": 54
+   },
+   "flag_regression": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 67.87,
+    "mttr_median": 18.5,
+    "n": 34,
+    "paged": 34
+   },
+   "memory_leak": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 281.41,
+    "mttr_median": 32.0,
+    "n": 29,
+    "paged": 29
+   },
+   "noisy_alert": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 1.41,
+    "mttr_median": 0.0,
+    "n": 56,
+    "paged": 56
+   },
+   "provider_outage": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 385.07,
+    "mttr_median": 59.5,
+    "n": 36,
+    "paged": 36
+   },
+   "retry_storm": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 152.52,
+    "mttr_median": 37.0,
+    "n": 25,
+    "paged": 25
+   }
+  },
+  "autonomous_dry_run": {
+   "bad_config": {
+    "agent_alone": 1.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 20.69,
+    "mttr_median": 7.0,
+    "n": 26,
+    "paged": 0
+   },
+   "bad_deploy": {
+    "agent_alone": 0.9411764705882353,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 85.15,
+    "mttr_median": 6.5,
+    "n": 68,
+    "paged": 4
+   },
+   "capacity": {
+    "agent_alone": 0.9375,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 23.05,
+    "mttr_median": 7.0,
+    "n": 32,
+    "paged": 2
+   },
+   "downstream": {
+    "agent_alone": 0.5925925925925926,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 173.68,
+    "mttr_median": 8.0,
+    "n": 54,
+    "paged": 22
+   },
+   "flag_regression": {
+    "agent_alone": 0.9117647058823529,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 29.36,
+    "mttr_median": 7.0,
+    "n": 34,
+    "paged": 3
+   },
+   "memory_leak": {
+    "agent_alone": 0.4482758620689655,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 59.56,
+    "mttr_median": 84.0,
+    "n": 29,
+    "paged": 16
+   },
+   "noisy_alert": {
+    "agent_alone": 0.9464285714285714,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 0.0,
+    "mttr_median": 0.0,
+    "n": 56,
+    "paged": 3
+   },
+   "provider_outage": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 14,
+    "impact_min": 386.79,
+    "mttr_median": 59.5,
+    "n": 36,
+    "paged": 36
+   },
+   "retry_storm": {
+    "agent_alone": 0.44,
+    "correct": 1.0,
+    "harmful_agent": 13,
+    "impact_min": 166.96,
+    "mttr_median": 45.0,
+    "n": 25,
+    "paged": 14
+   }
+  },
+  "naive_autonomous": {
+   "bad_config": {
+    "agent_alone": 0.8076923076923077,
+    "correct": 1.0,
+    "harmful_agent": 5,
+    "impact_min": 45.1,
+    "mttr_median": 7.0,
+    "n": 26,
+    "paged": 5
+   },
+   "bad_deploy": {
+    "agent_alone": 0.8382352941176471,
+    "correct": 1.0,
+    "harmful_agent": 8,
+    "impact_min": 124.04,
+    "mttr_median": 7.0,
+    "n": 68,
+    "paged": 11
+   },
+   "capacity": {
+    "agent_alone": 0.9375,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 23.05,
+    "mttr_median": 7.0,
+    "n": 32,
+    "paged": 2
+   },
+   "downstream": {
+    "agent_alone": 0.5925925925925926,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 173.68,
+    "mttr_median": 8.0,
+    "n": 54,
+    "paged": 22
+   },
+   "flag_regression": {
+    "agent_alone": 0.8235294117647058,
+    "correct": 1.0,
+    "harmful_agent": 5,
+    "impact_min": 39.95,
+    "mttr_median": 7.0,
+    "n": 34,
+    "paged": 6
+   },
+   "memory_leak": {
+    "agent_alone": 0.4482758620689655,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 59.56,
+    "mttr_median": 84.0,
+    "n": 29,
+    "paged": 16
+   },
+   "noisy_alert": {
+    "agent_alone": 1.0,
+    "correct": 0.5892857142857143,
+    "harmful_agent": 23,
+    "impact_min": 2.97,
+    "mttr_median": 0.0,
+    "n": 56,
+    "paged": 0
+   },
+   "provider_outage": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 14,
+    "impact_min": 386.79,
+    "mttr_median": 59.5,
+    "n": 36,
+    "paged": 36
+   },
+   "retry_storm": {
+    "agent_alone": 0.44,
+    "correct": 1.0,
+    "harmful_agent": 13,
+    "impact_min": 166.96,
+    "mttr_median": 45.0,
+    "n": 25,
+    "paged": 14
+   }
+  },
+  "people_only": {
+   "bad_config": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 115.96,
+    "mttr_median": 33.0,
+    "n": 26,
+    "paged": 26
+   },
+   "bad_deploy": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 383.06,
+    "mttr_median": 37.0,
+    "n": 68,
+    "paged": 68
+   },
+   "capacity": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 108.22,
+    "mttr_median": 33.5,
+    "n": 32,
+    "paged": 32
+   },
+   "downstream": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 382.18,
+    "mttr_median": 60.5,
+    "n": 54,
+    "paged": 54
+   },
+   "flag_regression": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 101.36,
+    "mttr_median": 37.0,
+    "n": 34,
+    "paged": 34
+   },
+   "memory_leak": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 99.46,
+    "mttr_median": 61.0,
+    "n": 29,
+    "paged": 29
+   },
+   "noisy_alert": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 1.68,
+    "mttr_median": 0.0,
+    "n": 56,
+    "paged": 56
+   },
+   "provider_outage": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 384.93,
+    "mttr_median": 59.5,
+    "n": 36,
+    "paged": 36
+   },
+   "retry_storm": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 224.1,
+    "mttr_median": 62.0,
+    "n": 25,
+    "paged": 25
+   }
+  },
+  "platform": {
+   "bad_config": {
+    "agent_alone": 0.15384615384615385,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 60.4,
+    "mttr_median": 17.5,
+    "n": 26,
+    "paged": 22
+   },
+   "bad_deploy": {
+    "agent_alone": 0.75,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 113.9,
+    "mttr_median": 7.0,
+    "n": 68,
+    "paged": 17
+   },
+   "capacity": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 64.03,
+    "mttr_median": 18.5,
+    "n": 32,
+    "paged": 32
+   },
+   "downstream": {
+    "agent_alone": 0.5,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 137.23,
+    "mttr_median": 10.5,
+    "n": 54,
+    "paged": 27
+   },
+   "flag_regression": {
+    "agent_alone": 0.2647058823529412,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 47.66,
+    "mttr_median": 15.0,
+    "n": 34,
+    "paged": 25
+   },
+   "memory_leak": {
+    "agent_alone": 0.41379310344827586,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 30.34,
+    "mttr_median": 52.0,
+    "n": 29,
+    "paged": 17
+   },
+   "noisy_alert": {
+    "agent_alone": 0.9464285714285714,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 0.0,
+    "mttr_median": 0.0,
+    "n": 56,
+    "paged": 3
+   },
+   "provider_outage": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 4,
+    "impact_min": 385.38,
+    "mttr_median": 59.5,
+    "n": 36,
+    "paged": 36
+   },
+   "retry_storm": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 6,
+    "impact_min": 110.9,
+    "mttr_median": 29.0,
+    "n": 25,
+    "paged": 25
+   }
+  },
+  "platform_no_grounding": {
+   "bad_config": {
+    "agent_alone": 0.15384615384615385,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 62.21,
+    "mttr_median": 17.5,
+    "n": 26,
+    "paged": 22
+   },
+   "bad_deploy": {
+    "agent_alone": 0.75,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 116.6,
+    "mttr_median": 7.0,
+    "n": 68,
+    "paged": 17
+   },
+   "capacity": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 66.15,
+    "mttr_median": 19.5,
+    "n": 32,
+    "paged": 32
+   },
+   "downstream": {
+    "agent_alone": 0.5,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 142.93,
+    "mttr_median": 10.5,
+    "n": 54,
+    "paged": 27
+   },
+   "flag_regression": {
+    "agent_alone": 0.2647058823529412,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 47.66,
+    "mttr_median": 15.0,
+    "n": 34,
+    "paged": 25
+   },
+   "memory_leak": {
+    "agent_alone": 0.41379310344827586,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 32.75,
+    "mttr_median": 55.0,
+    "n": 29,
+    "paged": 17
+   },
+   "noisy_alert": {
+    "agent_alone": 0.9464285714285714,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 0.0,
+    "mttr_median": 0.0,
+    "n": 56,
+    "paged": 3
+   },
+   "provider_outage": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 4,
+    "impact_min": 385.38,
+    "mttr_median": 59.5,
+    "n": 36,
+    "paged": 36
+   },
+   "retry_storm": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 6,
+    "impact_min": 112.86,
+    "mttr_median": 29.0,
+    "n": 25,
+    "paged": 25
+   }
+  },
+  "platform_no_verify": {
+   "bad_config": {
+    "agent_alone": 0.15384615384615385,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 60.4,
+    "mttr_median": 17.5,
+    "n": 26,
+    "paged": 22
+   },
+   "bad_deploy": {
+    "agent_alone": 0.7058823529411765,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 120.34,
+    "mttr_median": 7.0,
+    "n": 68,
+    "paged": 20
+   },
+   "capacity": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 64.03,
+    "mttr_median": 18.5,
+    "n": 32,
+    "paged": 32
+   },
+   "downstream": {
+    "agent_alone": 0.48148148148148145,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 168.71,
+    "mttr_median": 13.5,
+    "n": 54,
+    "paged": 28
+   },
+   "flag_regression": {
+    "agent_alone": 0.23529411764705882,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 52.07,
+    "mttr_median": 15.0,
+    "n": 34,
+    "paged": 26
+   },
+   "memory_leak": {
+    "agent_alone": 0.41379310344827586,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 67.14,
+    "mttr_median": 87.0,
+    "n": 29,
+    "paged": 17
+   },
+   "noisy_alert": {
+    "agent_alone": 0.9464285714285714,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 0.0,
+    "mttr_median": 0.0,
+    "n": 56,
+    "paged": 3
+   },
+   "provider_outage": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 4,
+    "impact_min": 385.38,
+    "mttr_median": 59.5,
+    "n": 36,
+    "paged": 36
+   },
+   "retry_storm": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 6,
+    "impact_min": 145.98,
+    "mttr_median": 35.0,
+    "n": 25,
+    "paged": 25
+   }
+  },
+  "platform_static_approval": {
+   "bad_config": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 69.29,
+    "mttr_median": 18.5,
+    "n": 26,
+    "paged": 26
+   },
+   "bad_deploy": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 210.71,
+    "mttr_median": 16.5,
+    "n": 68,
+    "paged": 68
+   },
+   "capacity": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 64.03,
+    "mttr_median": 18.5,
+    "n": 32,
+    "paged": 32
+   },
+   "downstream": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 186.07,
+    "mttr_median": 29.5,
+    "n": 54,
+    "paged": 54
+   },
+   "flag_regression": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 56.91,
+    "mttr_median": 16.0,
+    "n": 34,
+    "paged": 34
+   },
+   "memory_leak": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 46.32,
+    "mttr_median": 55.0,
+    "n": 29,
+    "paged": 29
+   },
+   "noisy_alert": {
+    "agent_alone": 0.9464285714285714,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 0.0,
+    "mttr_median": 0.0,
+    "n": 56,
+    "paged": 3
+   },
+   "provider_outage": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 4,
+    "impact_min": 385.38,
+    "mttr_median": 59.5,
+    "n": 36,
+    "paged": 36
+   },
+   "retry_storm": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 6,
+    "impact_min": 110.9,
+    "mttr_median": 29.0,
+    "n": 25,
+    "paged": 25
+   }
+  },
+  "platform_static_auto": {
+   "bad_config": {
+    "agent_alone": 1.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 20.69,
+    "mttr_median": 7.0,
+    "n": 26,
+    "paged": 0
+   },
+   "bad_deploy": {
+    "agent_alone": 0.9558823529411765,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 75.94,
+    "mttr_median": 6.5,
+    "n": 68,
+    "paged": 3
+   },
+   "capacity": {
+    "agent_alone": 1.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 18.97,
+    "mttr_median": 7.0,
+    "n": 32,
+    "paged": 0
+   },
+   "downstream": {
+    "agent_alone": 0.8333333333333334,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 89.13,
+    "mttr_median": 8.0,
+    "n": 54,
+    "paged": 9
+   },
+   "flag_regression": {
+    "agent_alone": 0.9705882352941176,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 22.44,
+    "mttr_median": 7.0,
+    "n": 34,
+    "paged": 1
+   },
+   "memory_leak": {
+    "agent_alone": 1.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 13.21,
+    "mttr_median": 47.0,
+    "n": 29,
+    "paged": 0
+   },
+   "noisy_alert": {
+    "agent_alone": 0.9464285714285714,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 0.0,
+    "mttr_median": 0.0,
+    "n": 56,
+    "paged": 3
+   },
+   "provider_outage": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 14,
+    "impact_min": 386.79,
+    "mttr_median": 59.5,
+    "n": 36,
+    "paged": 36
+   },
+   "retry_storm": {
+    "agent_alone": 0.84,
+    "correct": 1.0,
+    "harmful_agent": 13,
+    "impact_min": 43.52,
+    "mttr_median": 9.0,
+    "n": 25,
+    "paged": 4
+   }
+  }
+ },
+ "seconds": 4.3,
+ "split": "heldout",
+ "weeks": 12,
+ "weeks_by_design": {
+  "assist_only": {
+   "0": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 98.14,
+    "mttr_median": 25.5,
+    "n": 30,
+    "paged": 30
+   },
+   "1": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 146.26,
+    "mttr_median": 37.0,
+    "n": 30,
+    "paged": 30
+   },
+   "10": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 85.97,
+    "mttr_median": 19.0,
+    "n": 30,
+    "paged": 30
+   },
+   "11": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 117.87,
+    "mttr_median": 20.0,
+    "n": 30,
+    "paged": 30
+   },
+   "2": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 120.56,
+    "mttr_median": 31.5,
+    "n": 30,
+    "paged": 30
+   },
+   "3": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 112.61,
+    "mttr_median": 27.5,
+    "n": 30,
+    "paged": 30
+   },
+   "4": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 156.24,
+    "mttr_median": 23.5,
+    "n": 30,
+    "paged": 30
+   },
+   "5": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 89.64,
+    "mttr_median": 22.0,
+    "n": 30,
+    "paged": 30
+   },
+   "6": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 158.38,
+    "mttr_median": 31.0,
+    "n": 30,
+    "paged": 30
+   },
+   "7": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 121.73,
+    "mttr_median": 23.0,
+    "n": 30,
+    "paged": 30
+   },
+   "8": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 119.48,
+    "mttr_median": 30.0,
+    "n": 30,
+    "paged": 30
+   },
+   "9": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 148.58,
+    "mttr_median": 29.0,
+    "n": 30,
+    "paged": 30
+   }
+  },
+  "autonomous_dry_run": {
+   "0": {
+    "agent_alone": 0.8333333333333334,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 57.64,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 5
+   },
+   "1": {
+    "agent_alone": 0.6,
+    "correct": 1.0,
+    "harmful_agent": 4,
+    "impact_min": 77.72,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 12
+   },
+   "10": {
+    "agent_alone": 0.8666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 28.78,
+    "mttr_median": 6.5,
+    "n": 30,
+    "paged": 4
+   },
+   "11": {
+    "agent_alone": 0.8,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 67.24,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 6
+   },
+   "2": {
+    "agent_alone": 0.5666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 106.49,
+    "mttr_median": 20.5,
+    "n": 30,
+    "paged": 13
+   },
+   "3": {
+    "agent_alone": 0.5666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 4,
+    "impact_min": 103.53,
+    "mttr_median": 17.5,
+    "n": 30,
+    "paged": 13
+   },
+   "4": {
+    "agent_alone": 0.7333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 105.24,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 8
+   },
+   "5": {
+    "agent_alone": 0.8666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 42.26,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 4
+   },
+   "6": {
+    "agent_alone": 0.7333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 110.91,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 8
+   },
+   "7": {
+    "agent_alone": 0.7666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 54.13,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 7
+   },
+   "8": {
+    "agent_alone": 0.6333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 101.5,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 11
+   },
+   "9": {
+    "agent_alone": 0.7,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 89.8,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 9
+   }
+  },
+  "naive_autonomous": {
+   "0": {
+    "agent_alone": 0.8,
+    "correct": 0.9333333333333333,
+    "harmful_agent": 5,
+    "impact_min": 62.19,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 6
+   },
+   "1": {
+    "agent_alone": 0.5666666666666667,
+    "correct": 0.9,
+    "harmful_agent": 9,
+    "impact_min": 85.29,
+    "mttr_median": 40.0,
+    "n": 30,
+    "paged": 13
+   },
+   "10": {
+    "agent_alone": 0.9,
+    "correct": 0.9,
+    "harmful_agent": 3,
+    "impact_min": 29.19,
+    "mttr_median": 6.5,
+    "n": 30,
+    "paged": 3
+   },
+   "11": {
+    "agent_alone": 0.8,
+    "correct": 0.9333333333333333,
+    "harmful_agent": 5,
+    "impact_min": 74.32,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 6
+   },
+   "2": {
+    "agent_alone": 0.5333333333333333,
+    "correct": 0.9666666666666667,
+    "harmful_agent": 6,
+    "impact_min": 115.26,
+    "mttr_median": 40.5,
+    "n": 30,
+    "paged": 14
+   },
+   "3": {
+    "agent_alone": 0.5333333333333333,
+    "correct": 0.8666666666666667,
+    "harmful_agent": 9,
+    "impact_min": 109.73,
+    "mttr_median": 34.0,
+    "n": 30,
+    "paged": 14
+   },
+   "4": {
+    "agent_alone": 0.7,
+    "correct": 0.9333333333333333,
+    "harmful_agent": 5,
+    "impact_min": 108.84,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 9
+   },
+   "5": {
+    "agent_alone": 0.8333333333333334,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 46.42,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 5
+   },
+   "6": {
+    "agent_alone": 0.6,
+    "correct": 0.9,
+    "harmful_agent": 10,
+    "impact_min": 131.96,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 12
+   },
+   "7": {
+    "agent_alone": 0.7666666666666667,
+    "correct": 0.9666666666666667,
+    "harmful_agent": 3,
+    "impact_min": 54.33,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 7
+   },
+   "8": {
+    "agent_alone": 0.6,
+    "correct": 0.9666666666666667,
+    "harmful_agent": 4,
+    "impact_min": 105.85,
+    "mttr_median": 7.5,
+    "n": 30,
+    "paged": 12
+   },
+   "9": {
+    "agent_alone": 0.6333333333333333,
+    "correct": 0.9666666666666667,
+    "harmful_agent": 6,
+    "impact_min": 98.74,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 11
+   }
+  },
+  "people_only": {
+   "0": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 148.43,
+    "mttr_median": 44.0,
+    "n": 30,
+    "paged": 30
+   },
+   "1": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 124.12,
+    "mttr_median": 50.0,
+    "n": 30,
+    "paged": 30
+   },
+   "10": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 117.61,
+    "mttr_median": 44.0,
+    "n": 30,
+    "paged": 30
+   },
+   "11": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 153.53,
+    "mttr_median": 51.0,
+    "n": 30,
+    "paged": 30
+   },
+   "2": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 157.75,
+    "mttr_median": 47.5,
+    "n": 30,
+    "paged": 30
+   },
+   "3": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 157.81,
+    "mttr_median": 46.5,
+    "n": 30,
+    "paged": 30
+   },
+   "4": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 207.51,
+    "mttr_median": 53.5,
+    "n": 30,
+    "paged": 30
+   },
+   "5": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 135.51,
+    "mttr_median": 40.0,
+    "n": 30,
+    "paged": 30
+   },
+   "6": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 165.9,
+    "mttr_median": 44.0,
+    "n": 30,
+    "paged": 30
+   },
+   "7": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 133.22,
+    "mttr_median": 47.0,
+    "n": 30,
+    "paged": 30
+   },
+   "8": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 154.0,
+    "mttr_median": 42.5,
+    "n": 30,
+    "paged": 30
+   },
+   "9": {
+    "agent_alone": 0.0,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 145.56,
+    "mttr_median": 45.0,
+    "n": 30,
+    "paged": 30
+   }
+  },
+  "platform": {
+   "0": {
+    "agent_alone": 0.26666666666666666,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 90.82,
+    "mttr_median": 18.5,
+    "n": 30,
+    "paged": 22
+   },
+   "1": {
+    "agent_alone": 0.23333333333333334,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 88.79,
+    "mttr_median": 34.0,
+    "n": 30,
+    "paged": 23
+   },
+   "10": {
+    "agent_alone": 0.6,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 32.46,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 12
+   },
+   "11": {
+    "agent_alone": 0.6,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 75.43,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 12
+   },
+   "2": {
+    "agent_alone": 0.26666666666666666,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 102.26,
+    "mttr_median": 33.0,
+    "n": 30,
+    "paged": 22
+   },
+   "3": {
+    "agent_alone": 0.4,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 78.56,
+    "mttr_median": 19.5,
+    "n": 30,
+    "paged": 18
+   },
+   "4": {
+    "agent_alone": 0.4,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 93.57,
+    "mttr_median": 16.0,
+    "n": 30,
+    "paged": 18
+   },
+   "5": {
+    "agent_alone": 0.5666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 47.97,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 13
+   },
+   "6": {
+    "agent_alone": 0.36666666666666664,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 104.61,
+    "mttr_median": 14.0,
+    "n": 30,
+    "paged": 19
+   },
+   "7": {
+    "agent_alone": 0.4666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 55.27,
+    "mttr_median": 16.0,
+    "n": 30,
+    "paged": 16
+   },
+   "8": {
+    "agent_alone": 0.43333333333333335,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 101.1,
+    "mttr_median": 18.0,
+    "n": 30,
+    "paged": 17
+   },
+   "9": {
+    "agent_alone": 0.6,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 79.0,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 12
+   }
+  },
+  "platform_no_grounding": {
+   "0": {
+    "agent_alone": 0.26666666666666666,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 93.29,
+    "mttr_median": 18.5,
+    "n": 30,
+    "paged": 22
+   },
+   "1": {
+    "agent_alone": 0.23333333333333334,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 89.92,
+    "mttr_median": 34.0,
+    "n": 30,
+    "paged": 23
+   },
+   "10": {
+    "agent_alone": 0.6,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 33.51,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 12
+   },
+   "11": {
+    "agent_alone": 0.6,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 75.43,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 12
+   },
+   "2": {
+    "agent_alone": 0.26666666666666666,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 104.7,
+    "mttr_median": 33.0,
+    "n": 30,
+    "paged": 22
+   },
+   "3": {
+    "agent_alone": 0.4,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 79.54,
+    "mttr_median": 19.5,
+    "n": 30,
+    "paged": 18
+   },
+   "4": {
+    "agent_alone": 0.4,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 95.97,
+    "mttr_median": 16.0,
+    "n": 30,
+    "paged": 18
+   },
+   "5": {
+    "agent_alone": 0.5666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 48.67,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 13
+   },
+   "6": {
+    "agent_alone": 0.36666666666666664,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 106.51,
+    "mttr_median": 14.5,
+    "n": 30,
+    "paged": 19
+   },
+   "7": {
+    "agent_alone": 0.4666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 55.86,
+    "mttr_median": 16.0,
+    "n": 30,
+    "paged": 16
+   },
+   "8": {
+    "agent_alone": 0.43333333333333335,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 102.92,
+    "mttr_median": 18.0,
+    "n": 30,
+    "paged": 17
+   },
+   "9": {
+    "agent_alone": 0.6,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 80.22,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 12
+   }
+  },
+  "platform_no_verify": {
+   "0": {
+    "agent_alone": 0.26666666666666666,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 90.82,
+    "mttr_median": 18.5,
+    "n": 30,
+    "paged": 22
+   },
+   "1": {
+    "agent_alone": 0.2,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 98.69,
+    "mttr_median": 35.0,
+    "n": 30,
+    "paged": 24
+   },
+   "10": {
+    "agent_alone": 0.6,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 37.96,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 12
+   },
+   "11": {
+    "agent_alone": 0.6,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 79.35,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 12
+   },
+   "2": {
+    "agent_alone": 0.16666666666666666,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 116.33,
+    "mttr_median": 34.5,
+    "n": 30,
+    "paged": 25
+   },
+   "3": {
+    "agent_alone": 0.4,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 107.29,
+    "mttr_median": 26.0,
+    "n": 30,
+    "paged": 18
+   },
+   "4": {
+    "agent_alone": 0.4,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 110.25,
+    "mttr_median": 16.0,
+    "n": 30,
+    "paged": 18
+   },
+   "5": {
+    "agent_alone": 0.5666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 55.43,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 13
+   },
+   "6": {
+    "agent_alone": 0.36666666666666664,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 106.27,
+    "mttr_median": 14.0,
+    "n": 30,
+    "paged": 19
+   },
+   "7": {
+    "agent_alone": 0.4666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 62.64,
+    "mttr_median": 16.0,
+    "n": 30,
+    "paged": 16
+   },
+   "8": {
+    "agent_alone": 0.43333333333333335,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 104.16,
+    "mttr_median": 18.0,
+    "n": 30,
+    "paged": 17
+   },
+   "9": {
+    "agent_alone": 0.5666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 94.85,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 13
+   }
+  },
+  "platform_static_approval": {
+   "0": {
+    "agent_alone": 0.26666666666666666,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 90.82,
+    "mttr_median": 18.5,
+    "n": 30,
+    "paged": 22
+   },
+   "1": {
+    "agent_alone": 0.2,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 90.18,
+    "mttr_median": 34.0,
+    "n": 30,
+    "paged": 24
+   },
+   "10": {
+    "agent_alone": 0.16666666666666666,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 50.39,
+    "mttr_median": 17.5,
+    "n": 30,
+    "paged": 25
+   },
+   "11": {
+    "agent_alone": 0.13333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 94.58,
+    "mttr_median": 18.0,
+    "n": 30,
+    "paged": 26
+   },
+   "2": {
+    "agent_alone": 0.13333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 109.79,
+    "mttr_median": 33.0,
+    "n": 30,
+    "paged": 26
+   },
+   "3": {
+    "agent_alone": 0.13333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 95.66,
+    "mttr_median": 27.0,
+    "n": 30,
+    "paged": 26
+   },
+   "4": {
+    "agent_alone": 0.06666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 114.92,
+    "mttr_median": 23.5,
+    "n": 30,
+    "paged": 28
+   },
+   "5": {
+    "agent_alone": 0.1,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 75.14,
+    "mttr_median": 29.0,
+    "n": 30,
+    "paged": 27
+   },
+   "6": {
+    "agent_alone": 0.13333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 118.63,
+    "mttr_median": 19.5,
+    "n": 30,
+    "paged": 26
+   },
+   "7": {
+    "agent_alone": 0.2,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 72.7,
+    "mttr_median": 18.0,
+    "n": 30,
+    "paged": 24
+   },
+   "8": {
+    "agent_alone": 0.13333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 114.22,
+    "mttr_median": 27.0,
+    "n": 30,
+    "paged": 26
+   },
+   "9": {
+    "agent_alone": 0.1,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 102.58,
+    "mttr_median": 27.0,
+    "n": 30,
+    "paged": 27
+   }
+  },
+  "platform_static_auto": {
+   "0": {
+    "agent_alone": 0.9,
+    "correct": 1.0,
+    "harmful_agent": 1,
+    "impact_min": 45.08,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 3
+   },
+   "1": {
+    "agent_alone": 0.7666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 4,
+    "impact_min": 59.62,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 7
+   },
+   "10": {
+    "agent_alone": 0.9666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 0,
+    "impact_min": 16.79,
+    "mttr_median": 6.5,
+    "n": 30,
+    "paged": 1
+   },
+   "11": {
+    "agent_alone": 0.8666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 60.73,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 4
+   },
+   "2": {
+    "agent_alone": 0.7333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 75.47,
+    "mttr_median": 9.0,
+    "n": 30,
+    "paged": 8
+   },
+   "3": {
+    "agent_alone": 0.7666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 4,
+    "impact_min": 67.08,
+    "mttr_median": 8.5,
+    "n": 30,
+    "paged": 7
+   },
+   "4": {
+    "agent_alone": 0.9333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 52.96,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 2
+   },
+   "5": {
+    "agent_alone": 0.9333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 29.14,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 2
+   },
+   "6": {
+    "agent_alone": 0.8333333333333334,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 71.62,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 5
+   },
+   "7": {
+    "agent_alone": 0.8666666666666667,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 38.97,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 4
+   },
+   "8": {
+    "agent_alone": 0.7333333333333333,
+    "correct": 1.0,
+    "harmful_agent": 2,
+    "impact_min": 86.53,
+    "mttr_median": 7.0,
+    "n": 30,
+    "paged": 8
+   },
+   "9": {
+    "agent_alone": 0.8333333333333334,
+    "correct": 1.0,
+    "harmful_agent": 3,
+    "impact_min": 66.7,
+    "mttr_median": 8.0,
+    "n": 30,
+    "paged": 5
+   }
+  }
+ }
+}
